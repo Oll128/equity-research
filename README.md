@@ -1,5 +1,7 @@
 # Equity Research — AI Data-Centre Cooling
 
+[![tests](https://github.com/Oll128/equity-research/actions/workflows/tests.yml/badge.svg)](https://github.com/Oll128/equity-research/actions/workflows/tests.yml)
+
 Bottom-up equity research on the listed thermal-management supply chain serving AI data centres:
 direct-to-chip cold plates, coolant distribution units (CDUs), facility-level heat rejection and
 immersion cooling.
@@ -36,7 +38,8 @@ refreshed daily, fundamentals weekly)
   - benchmarking against named listed competitors;
   - for SEC registrants, the debt-maturity profile from 10-K XBRL data.
 - **Earnings call monitoring.** Reported results, guidance revisions and management commitments,
-  tracked quarter on quarter. Delivery is assessed against prior statements (see below).
+  tracked quarter on quarter for Vertiv and AAON. Delivery is assessed against prior statements
+  (see below).
 - **Sector outlook.** A sourced synthesis of third-party industry research: market size, growth
   forecasts, and where the research agrees and disagrees. Findings are cross-checked against current
   news flow.
@@ -53,6 +56,25 @@ Conventional transcript tools summarise a single call in isolation. This tracker
 **longitudinal comparison**. It records what management reports, guides to and commits to on each
 call. Each later quarter is then tested against those statements, so revisions, slippage and
 omissions are surfaced systematically rather than left to recall.
+
+### Coverage
+
+Trackers are currently maintained for **Vertiv (VRT)** and **AAON (AAON)**:
+- Vertiv, the largest listed specialist in data-centre power and thermal infrastructure;
+- AAON, a US HVAC manufacturer with a fast-growing data-centre cooling business.
+
+Together they pair a large-cap specialist with a smaller industrial whose growth increasingly depends
+on data-centre demand.
+
+The pipeline is ticker-agnostic and can be extended to any company in the universe. Adding a name
+requires no code changes, only:
+
+- a configuration entry: company name, fiscal year-end month, management names and company-specific
+  KPI hints;
+- the call transcripts.
+
+Each additional company-quarter incurs one model extraction call, which is cost-estimated before it
+runs.
 
 ### Process
 

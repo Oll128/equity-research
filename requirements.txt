@@ -1,9 +1,13 @@
-# Core: earnings tracker, page generator, data fetchers, tests
-anthropic
-jsonschema
-python-dotenv
-requests
-yfinance
-curl_cffi
-beautifulsoup4
-pytest
+# Core: earnings tracker, report generator, data fetchers, tests.
+# Pinned to the versions the pipeline runs on (CI installs exactly these).
+anthropic==1.14.0
+httpx==0.28.1
+jsonschema==4.26.0
+python-dotenv==1.2.4
+requests==2.34.2
+yfinance==1.7.0
+curl_cffi==0.16.3
+beautifulsoup4==4.15.0
+pandas==3.0.6
+numpy==1.26.4
+pytest==9.1.1
