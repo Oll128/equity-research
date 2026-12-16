@@ -1,0 +1,8 @@
+# Optional: research-paper ingestion (docling) and local embeddings for retrieval and
+# commitment matching. Python 3.10+. First use downloads the docling layout models and
+# BAAI/bge-small-en-v1.5 (one-time, free).
+docling
+sentence-transformers
+numpy
+# Debt-maturity ladder from 10-K XBRL (tools/_debt_ladder.py)
+edgartools

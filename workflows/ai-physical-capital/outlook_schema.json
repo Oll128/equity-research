@@ -1,0 +1,298 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AI cooling chain outlook",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "executive_summary",
+    "market_figures",
+    "layers",
+    "cross_paper",
+    "news_check",
+    "ticker_implications",
+    "evidence_gaps"
+  ],
+  "properties": {
+    "executive_summary": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 6,
+      "items": {
+        "$ref": "#/definitions/claim"
+      }
+    },
+    "market_figures": {
+      "type": "array",
+      "maxItems": 16,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "label",
+          "segment",
+          "layer",
+          "measure",
+          "value",
+          "unit",
+          "period",
+          "is_forecast",
+          "refs"
+        ],
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "segment": {
+            "type": "string"
+          },
+          "layer": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 4
+          },
+          "measure": {
+            "enum": [
+              "growth_yoy",
+              "growth_cagr",
+              "market_size",
+              "capacity",
+              "rack_density",
+              "other"
+            ]
+          },
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "enum": [
+              "%",
+              "$B",
+              "GW",
+              "MW",
+              "kW",
+              "other"
+            ]
+          },
+          "period": {
+            "type": "string"
+          },
+          "is_forecast": {
+            "type": "boolean"
+          },
+          "refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "layers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "layer",
+          "current_state",
+          "outlook_12_36m",
+          "drivers",
+          "risks",
+          "confidence"
+        ],
+        "properties": {
+          "layer": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4
+          },
+          "current_state": {
+            "type": "array",
+            "items": {
+              "$ref": "#/definitions/claim"
+            }
+          },
+          "outlook_12_36m": {
+            "type": "array",
+            "items": {
+              "$ref": "#/definitions/claim"
+            }
+          },
+          "drivers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/definitions/claim"
+            }
+          },
+          "risks": {
+            "type": "array",
+            "items": {
+              "$ref": "#/definitions/claim"
+            }
+          },
+          "confidence": {
+            "enum": [
+              "high",
+              "medium",
+              "low",
+              "insufficient evidence"
+            ]
+          }
+        }
+      }
+    },
+    "cross_paper": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "agreements",
+        "disagreements"
+      ],
+      "properties": {
+        "agreements": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/claim"
+          }
+        },
+        "disagreements": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "topic",
+              "positions",
+              "assessment"
+            ],
+            "properties": {
+              "topic": {
+                "type": "string"
+              },
+              "positions": {
+                "type": "array",
+                "minItems": 2,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "ref",
+                    "claim"
+                  ],
+                  "properties": {
+                    "ref": {
+                      "type": "string"
+                    },
+                    "claim": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "assessment": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "news_check": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "claim",
+          "news_ref",
+          "verdict",
+          "note"
+        ],
+        "properties": {
+          "claim": {
+            "type": "string"
+          },
+          "claim_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "news_ref": {
+            "type": "string"
+          },
+          "verdict": {
+            "enum": [
+              "supports",
+              "contradicts",
+              "unrelated"
+            ]
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "ticker_implications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "ticker",
+          "layer",
+          "view",
+          "refs"
+        ],
+        "properties": {
+          "ticker": {
+            "type": "string"
+          },
+          "layer": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4
+          },
+          "view": {
+            "type": "string"
+          },
+          "refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "evidence_gaps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "definitions": {
+    "claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "text",
+        "refs"
+      ],
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

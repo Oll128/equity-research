@@ -1,0 +1,191 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Institutional research view on the AI supply chain and cooling chain",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "summary",
+    "banks",
+    "consensus",
+    "divergence",
+    "gaps"
+  ],
+  "definitions": {
+    "claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "text",
+        "chain",
+        "refs"
+      ],
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "chain": {
+          "enum": [
+            "supply_chain",
+            "cooling"
+          ]
+        }
+      }
+    }
+  },
+  "properties": {
+    "summary": {
+      "type": "array",
+      "maxItems": 6,
+      "items": {
+        "$ref": "#/definitions/claim"
+      }
+    },
+    "banks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "bank",
+          "coverage",
+          "headline",
+          "claims",
+          "tickers"
+        ],
+        "properties": {
+          "bank": {
+            "enum": [
+              "JPM",
+              "GS",
+              "MS",
+              "C",
+              "BAC"
+            ]
+          },
+          "coverage": {
+            "enum": [
+              "substantive",
+              "thin",
+              "none"
+            ]
+          },
+          "headline": {
+            "type": "string"
+          },
+          "claims": {
+            "type": "array",
+            "items": {
+              "$ref": "#/definitions/claim"
+            }
+          },
+          "tickers": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "ticker",
+                "chain",
+                "view",
+                "refs"
+              ],
+              "properties": {
+                "ticker": {
+                  "type": "string"
+                },
+                "view": {
+                  "type": "string"
+                },
+                "refs": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "chain": {
+                  "enum": [
+                    "supply_chain",
+                    "cooling"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "consensus": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/claim"
+      }
+    },
+    "divergence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "topic",
+          "chain",
+          "positions"
+        ],
+        "properties": {
+          "topic": {
+            "type": "string"
+          },
+          "positions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "bank",
+                "text",
+                "refs"
+              ],
+              "properties": {
+                "bank": {
+                  "enum": [
+                    "JPM",
+                    "GS",
+                    "MS",
+                    "C",
+                    "BAC"
+                  ]
+                },
+                "text": {
+                  "type": "string"
+                },
+                "refs": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          },
+          "chain": {
+            "enum": [
+              "supply_chain",
+              "cooling"
+            ]
+          }
+        }
+      }
+    },
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

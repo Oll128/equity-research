@@ -1,0 +1,232 @@
+{
+  "status": "ok",
+  "error": null,
+  "model": "claude-sonnet-5-5",
+  "built_at": "2026-10-29T12:18:54+00:00",
+  "ticker": "VRT",
+  "quarter": "2026Q2",
+  "fingerprint": "6a370cecce4cfa8a",
+  "candidates": {
+    "C1": [
+      {
+        "record_id": "VRT-2026Q1-C4",
+        "project": "EMEA return to growth",
+        "statement": "EMEA expected to return to year-over-year sales growth in the second half of 2026, embedded in guidance.",
+        "target_quarter": "2026Q4",
+        "status": "new",
+        "score": 0.032787
+      },
+      {
+        "record_id": "VRT-2026Q1-C5",
+        "project": "2026 orders growth",
+        "statement": "Orders expected to be up year-over-year in 2026.",
+        "target_quarter": "2026Q4",
+        "status": "new",
+        "score": 0.032258
+      },
+      {
+        "record_id": "VRT-2026Q1-C8",
+        "project": "Capacity expansion ramp",
+        "statement": "Much of the added capacity starts to contribute in the second half of 2026.",
+        "target_quarter": "2026Q4",
+        "status": "new",
+        "score": 0.031746
+      }
+    ],
+    "C2": [
+      {
+        "record_id": "VRT-2026Q1-C4",
+        "project": "EMEA return to growth",
+        "statement": "EMEA expected to return to year-over-year sales growth in the second half of 2026, embedded in guidance.",
+        "target_quarter": "2026Q4",
+        "status": "new",
+        "score": 0.032522
+      },
+      {
+        "record_id": "VRT-2026Q1-C8",
+        "project": "Capacity expansion ramp",
+        "statement": "Much of the added capacity starts to contribute in the second half of 2026.",
+        "target_quarter": "2026Q4",
+        "status": "new",
+        "score": 0.032522
+      },
+      {
+        "record_id": "VRT-2026Q1-C3",
+        "project": "800-volt DC product launches",
+        "statement": "800-volt DC programs on time with launches in the second half of 2026; shipping/ramp more a 2027 event.",
+        "target_quarter": "2026Q4",
+        "status": "new",
+        "score": 0.031498
+      }
+    ],
+    "C3": [
+      {
+        "record_id": "VRT-2026Q1-C3",
+        "project": "800-volt DC product launches",
+        "statement": "800-volt DC programs on time with launches in the second half of 2026; shipping/ramp more a 2027 event.",
+        "target_quarter": "2026Q4",
+        "status": "new",
+        "score": 0.032787
+      },
+      {
+        "record_id": "VRT-2026Q1-C5",
+        "project": "2026 orders growth",
+        "statement": "Orders expected to be up year-over-year in 2026.",
+        "target_quarter": "2026Q4",
+        "status": "new",
+        "score": 0.032258
+      },
+      {
+        "record_id": "VRT-2026Q1-C6",
+        "project": "Positive price-to-cost 2026",
+        "statement": "Expect positive price-to-cost in 2026 including tariffs and countermeasures.",
+        "target_quarter": "2026Q4",
+        "status": "new",
+        "score": 0.031746
+      }
+    ],
+    "C4": [
+      {
+        "record_id": "VRT-2026Q1-C3",
+        "project": "800-volt DC product launches",
+        "statement": "800-volt DC programs on time with launches in the second half of 2026; shipping/ramp more a 2027 event.",
+        "target_quarter": "2026Q4",
+        "status": "new",
+        "score": 0.032787
+      },
+      {
+        "record_id": "VRT-2026Q1-C8",
+        "project": "Capacity expansion ramp",
+        "statement": "Much of the added capacity starts to contribute in the second half of 2026.",
+        "target_quarter": "2026Q4",
+        "status": "new",
+        "score": 0.016129
+      },
+      {
+        "record_id": "VRT-2026Q1-C2",
+        "project": "Thermal Key acquisition",
+        "statement": "Thermal Key acquisition, expanding thermal portfolio with dry coolers, anticipated to close in a few months.",
+        "target_quarter": "2026Q3",
+        "status": "new",
+        "score": 0.015873
+      }
+    ],
+    "C5": [
+      {
+        "record_id": "VRT-2026Q1-C2",
+        "project": "Thermal Key acquisition",
+        "statement": "Thermal Key acquisition, expanding thermal portfolio with dry coolers, anticipated to close in a few months.",
+        "target_quarter": "2026Q3",
+        "status": "new",
+        "score": 0.032787
+      },
+      {
+        "record_id": "VRT-2026Q1-C5",
+        "project": "2026 orders growth",
+        "statement": "Orders expected to be up year-over-year in 2026.",
+        "target_quarter": "2026Q4",
+        "status": "new",
+        "score": 0.016129
+      },
+      {
+        "record_id": "VRT-2026Q1-C3",
+        "project": "800-volt DC product launches",
+        "statement": "800-volt DC programs on time with launches in the second half of 2026; shipping/ramp more a 2027 event.",
+        "target_quarter": "2026Q4",
+        "status": "new",
+        "score": 0.015873
+      }
+    ],
+    "C6": [
+      {
+        "record_id": "VRT-2026Q1-C2",
+        "project": "Thermal Key acquisition",
+        "statement": "Thermal Key acquisition, expanding thermal portfolio with dry coolers, anticipated to close in a few months.",
+        "target_quarter": "2026Q3",
+        "status": "new",
+        "score": 0.032787
+      },
+      {
+        "record_id": "VRT-2026Q1-C3",
+        "project": "800-volt DC product launches",
+        "statement": "800-volt DC programs on time with launches in the second half of 2026; shipping/ramp more a 2027 event.",
+        "target_quarter": "2026Q4",
+        "status": "new",
+        "score": 0.016129
+      },
+      {
+        "record_id": "VRT-2026Q1-C5",
+        "project": "2026 orders growth",
+        "statement": "Orders expected to be up year-over-year in 2026.",
+        "target_quarter": "2026Q4",
+        "status": "new",
+        "score": 0.015873
+      }
+    ],
+    "C7": [
+      {
+        "record_id": "VRT-2026Q1-C8",
+        "project": "Capacity expansion ramp",
+        "statement": "Much of the added capacity starts to contribute in the second half of 2026.",
+        "target_quarter": "2026Q4",
+        "status": "new",
+        "score": 0.032522
+      },
+      {
+        "record_id": "VRT-2026Q1-C4",
+        "project": "EMEA return to growth",
+        "statement": "EMEA expected to return to year-over-year sales growth in the second half of 2026, embedded in guidance.",
+        "target_quarter": "2026Q4",
+        "status": "new",
+        "score": 0.032002
+      },
+      {
+        "record_id": "VRT-2026Q1-C5",
+        "project": "2026 orders growth",
+        "statement": "Orders expected to be up year-over-year in 2026.",
+        "target_quarter": "2026Q4",
+        "status": "new",
+        "score": 0.031778
+      }
+    ]
+  },
+  "decisions": {
+    "C1": {
+      "record_id": "VRT-2026Q1-C4",
+      "confidence": 0.95,
+      "reason": "Both say EMEA returns to sales growth in H2 2026."
+    },
+    "C2": {
+      "record_id": null,
+      "confidence": 0.15,
+      "reason": "An Americas Q2 revenue timing delay is not EMEA growth, capacity ramp, or 800V launches."
+    },
+    "C3": {
+      "record_id": "VRT-2026Q1-C3",
+      "confidence": 0.7,
+      "reason": "Same 800V DC architecture program, though the wording differs (sidecar/MV UPS validation in 2026 with 2027 deployment vs. H2 2026 launches with 2027 ramp)."
+    },
+    "C4": {
+      "record_id": null,
+      "confidence": 0.3,
+      "reason": "A longer-term 800V DC data-hall architecture with 2027 validation and 2028 deployment is a later-stage effort than the H2 2026 launches in C3, so probably separate."
+    },
+    "C5": {
+      "record_id": null,
+      "confidence": 0.1,
+      "reason": "Thermo King is a different acquisition from Thermal Key."
+    },
+    "C6": {
+      "record_id": null,
+      "confidence": 0.1,
+      "reason": "Thermal-Lube is a different acquisition from Thermal Key."
+    },
+    "C7": {
+      "record_id": "VRT-2026Q1-C8",
+      "confidence": 0.5,
+      "reason": "The capex step-up to expand capacity plausibly funds the capacity ramp, but the wording is vague and they are different promises (spending vs. contribution)."
+    }
+  },
+  "warnings": [],
+  "template_version": "4db41c27f762"
+}

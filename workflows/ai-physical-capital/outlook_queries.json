@@ -1,0 +1,24 @@
+{
+  "_comment": "Retrieval plan for build_cooling_outlook.py. Each query is run through hybrid search; results are deduped into one evidence pack. {layer} queries are expanded once per layer using the layer name from tools/ai_capital_universe.json. Editing this file changes what evidence the outlook sees (free) — the prompt/schema change how it is written.",
+  "per_query_k": 6,
+  "max_per_source": 2,
+  "max_evidence_chunks": 70,
+  "max_evidence_chars": 160000,
+  "layer_aspects": [
+    "{layer}: current technology, deployment status and thermal density limits",
+    "{layer}: demand drivers, adoption rates and market size forecasts",
+    "{layer}: competitive landscape, leading suppliers and market share",
+    "{layer}: technology roadmap and outlook over the next 1 to 3 years",
+    "{layer}: risks, bottlenecks, supply constraints and substitution threats"
+  ],
+  "cross_cutting": [
+    "rack power density trends kW per rack for AI GPU clusters",
+    "liquid cooling versus air cooling transition share of data centres",
+    "direct-to-chip cold plate adoption with next-generation GPUs",
+    "immersion cooling adoption barriers and two-phase dielectric fluids",
+    "data centre capex forecasts for cooling and thermal management",
+    "PUE and water usage efficiency of cooling architectures",
+    "heat reuse and waste heat recovery from AI data centres",
+    "supply chain constraints lead times for chillers CDUs and cooling equipment"
+  ]
+}

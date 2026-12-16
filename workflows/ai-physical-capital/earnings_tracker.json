@@ -1,0 +1,77 @@
+{
+  "tickers": {
+    "VRT": {
+      "name": "Vertiv Holdings Co",
+      "fiscal_year_end_month": 12,
+      "management": [],
+      "kpi_hints": [
+        "orders growth (organic)",
+        "backlog",
+        "book-to-bill",
+        "adjusted operating margin",
+        "adjusted free cash flow",
+        "net leverage",
+        "Americas / APAC / EMEA organic growth"
+      ]
+    },
+    "AAON": {
+      "name": "AAON, Inc.",
+      "fiscal_year_end_month": 12,
+      "management": [],
+      "kpi_hints": [
+        "net sales growth",
+        "BasX / data-centre sales",
+        "backlog",
+        "bookings",
+        "gross margin",
+        "AAON Oklahoma / AAON Coil Products / BasX segment sales",
+        "capital expenditure",
+        "free cash flow"
+      ]
+    }
+  },
+  "filename_pattern": "^(?P<ticker>[A-Za-z0-9.\\-]+)_(?P<year>20\\d\\d)Q(?P<q>[1-4])\\.(?P<ext>pdf|docx|txt|md)$",
+  "lexicons": {
+    "hedge": ["may", "might", "could", "perhaps", "possibly", "potentially", "probably", "likely", "unlikely",
+              "somewhat", "relatively", "fairly", "roughly", "uncertain", "uncertainty", "we think", "we believe",
+              "i think", "i believe", "it seems", "appears to", "sort of", "kind of", "to some extent",
+              "hopefully", "assuming", "depending on", "subject to", "too early"],
+    "caution": ["headwind", "headwinds", "challenging", "challenge", "challenges", "volatile", "volatility",
+                "pressure", "pressures", "softness", "soft", "delay", "delays", "delayed", "cautious",
+                "slowdown", "weaker", "weakness", "tariff", "tariffs", "constraint", "constraints", "disruption"]
+  },
+  "topics": {
+    "AI / data-centre demand": ["ai", "artificial intelligence", "data center", "data centre", "hyperscale", "hyperscaler", "colocation", "gpu"],
+    "Liquid cooling": ["liquid cooling", "cdu", "cdus", "coolant distribution", "cold plate", "direct-to-chip", "immersion"],
+    "Orders & backlog": ["orders", "backlog", "book-to-bill", "pipeline"],
+    "Pricing": ["pricing", "price increase", "price increases", "price/cost", "price cost"],
+    "Margins": ["margin", "margins", "incremental margin", "operating margin"],
+    "Capacity expansion": ["capacity", "new facility", "new plant", "expansion", "ramp", "footprint"],
+    "M&A": ["acquisition", "acquire", "acquired", "m&a", "bolt-on", "deal"],
+    "Tariffs & trade": ["tariff", "tariffs", "trade", "section 232", "duties"],
+    "Supply chain": ["supply chain", "supplier", "suppliers", "lead time", "lead times", "component"],
+    "Power & grid": ["power", "grid", "ups", "switchgear", "busway", "gigawatt", "megawatt"],
+    "Services": ["services", "service revenue", "installed base", "aftermarket"],
+    "Regions: China / EMEA": ["china", "emea", "europe", "apac"],
+    "Capital return": ["buyback", "repurchase", "dividend", "capital allocation", "leverage"]
+  },
+  "thresholds": {
+    "guidance_maintained_pct": 0.5,
+    "match_auto_merge": 0.8,
+    "match_review": 0.5,
+    "match_candidates": 3,
+    "topic_present_min": 2,
+    "topic_lookback": 3,
+    "topic_present_in": 2
+  },
+  "models": {
+    "extract": "claude-sonnet-5-5",
+    "match": "claude-sonnet-5-5"
+  },
+  "cost_assumptions_usd_per_mtok": {
+    "note": "Planning figures for --dry-run estimates only; check current Anthropic pricing.",
+    "claude-sonnet-5-5": {"input": 3.0, "output": 15.0},
+    "claude-opus-5-5": {"input": 15.0, "output": 75.0}
+  },
+  "expected_output_tokens": {"extract": 6000, "match": 1500}
+}

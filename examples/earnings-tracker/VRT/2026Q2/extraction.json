@@ -1,0 +1,524 @@
+{
+  "status": "ok",
+  "error": null,
+  "model": "claude-sonnet-5-5",
+  "template_version": "f770e48cc17b",
+  "built_at": "2026-10-29T12:17:50+00:00",
+  "ticker": "VRT",
+  "quarter": "2026Q2",
+  "transcript_sha256": "984976f3bd5e0b049602a5f83ee586cbe4d07895c3b043ee797c7eff2a16455f",
+  "warnings": [
+    "metric 'Net leverage': value -0.1 is not in its quote.",
+    "KPI 'EMEA organic growth': value -2 is not in its quote."
+  ],
+  "extraction": {
+    "quarter": "2026Q2",
+    "metrics": [
+      {
+        "metric": "revenue",
+        "label": "Net sales",
+        "value": 3.274,
+        "unit": "USD_bn",
+        "basis": "reported",
+        "scope": "quarter",
+        "quote": "Looking at net sales, we delivered $3.274 billion in the quarter",
+        "ref": "2026Q2:S5",
+        "verified": true
+      },
+      {
+        "metric": "organic_revenue_growth",
+        "label": "Organic sales growth",
+        "value": 18,
+        "unit": "pct",
+        "basis": "organic",
+        "scope": "quarter",
+        "quote": "Organic sales growth was 18%, with 5% additional growth contribution from acquisitions",
+        "ref": "2026Q2:S5",
+        "verified": true
+      },
+      {
+        "metric": "adj_operating_profit",
+        "label": "Adjusted operating profit",
+        "value": 738,
+        "unit": "USD_m",
+        "basis": "adjusted",
+        "scope": "quarter",
+        "quote": "Moving to adjusted operating profit, we delivered $738 million",
+        "ref": "2026Q2:S5",
+        "verified": true
+      },
+      {
+        "metric": "adj_operating_margin",
+        "label": "Adjusted operating margin",
+        "value": 22.6,
+        "unit": "pct",
+        "basis": "adjusted",
+        "scope": "quarter",
+        "quote": "Adjusted operating margin of 22.6% expanded 410 basis points year-over-year",
+        "ref": "2026Q2:S5",
+        "verified": true
+      },
+      {
+        "metric": "adj_eps",
+        "label": "Adjusted diluted EPS",
+        "value": 1.52,
+        "unit": "USD_per_share",
+        "basis": "adjusted",
+        "scope": "quarter",
+        "quote": "On adjusted diluted EPS, we delivered $1.52",
+        "ref": "2026Q2:S5",
+        "verified": true
+      },
+      {
+        "metric": "adj_free_cash_flow",
+        "label": "Adjusted free cash flow",
+        "value": 925,
+        "unit": "USD_m",
+        "basis": "adjusted",
+        "scope": "quarter",
+        "quote": "adjusted free cash flow momentum was outstanding, with the quarter ending at $925 million",
+        "ref": "2026Q2:S5",
+        "verified": true
+      },
+      {
+        "metric": "net_leverage",
+        "label": "Net leverage",
+        "value": -0.1,
+        "unit": "x",
+        "basis": "reported",
+        "scope": "point_in_time",
+        "quote": "At our quarter end, our net leverage is at negative 0.1x",
+        "ref": "2026Q2:S5",
+        "verified": false
+      }
+    ],
+    "kpis": [
+      {
+        "label": "Americas organic growth",
+        "value": 21,
+        "unit": "pct",
+        "quote": "Americas grew 21% organically, APAC grew 26% organically, and EMEA was down 2% organically",
+        "ref": "2026Q2:S5",
+        "verified": true
+      },
+      {
+        "label": "APAC organic growth",
+        "value": 26,
+        "unit": "pct",
+        "quote": "Americas grew 21% organically, APAC grew 26% organically, and EMEA was down 2% organically",
+        "ref": "2026Q2:S5",
+        "verified": true
+      },
+      {
+        "label": "EMEA organic growth",
+        "value": -2,
+        "unit": "pct",
+        "quote": "Americas grew 21% organically, APAC grew 26% organically, and EMEA was down 2% organically",
+        "ref": "2026Q2:S5",
+        "verified": false
+      },
+      {
+        "label": "Free cash flow conversion",
+        "value": 150,
+        "unit": "pct",
+        "quote": "Free cash flow conversion exceeded 150% in the quarter.",
+        "ref": "2026Q2:S4",
+        "verified": true
+      },
+      {
+        "label": "Net sales growth",
+        "value": 24,
+        "unit": "pct",
+        "quote": "Net sales were up 24% versus Q2 2025",
+        "ref": "2026Q2:S4",
+        "verified": true
+      }
+    ],
+    "guidance": [
+      {
+        "metric": "revenue",
+        "label": "FY2026 net sales",
+        "period": "FY2026",
+        "low": null,
+        "high": null,
+        "point": 14,
+        "unit": "USD_bn",
+        "quote": "For net sales, we now expect $14 billion at the midpoint",
+        "ref": "2026Q2:S5",
+        "verified": true
+      },
+      {
+        "metric": "organic_revenue_growth",
+        "label": "FY2026 organic sales growth",
+        "period": "FY2026",
+        "low": null,
+        "high": null,
+        "point": 31,
+        "unit": "pct",
+        "quote": "Organic sales growth is expected to be 31%, with 5% growth from acquisitions",
+        "ref": "2026Q2:S5",
+        "verified": true
+      },
+      {
+        "metric": "adj_eps",
+        "label": "FY2026 adjusted diluted EPS",
+        "period": "FY2026",
+        "low": 6.65,
+        "high": 6.75,
+        "point": null,
+        "unit": "USD_per_share",
+        "quote": "The updated range is now $6.65 to $6.75.",
+        "ref": "2026Q2:S5",
+        "verified": true
+      },
+      {
+        "metric": "adj_operating_profit",
+        "label": "FY2026 adjusted operating profit",
+        "period": "FY2026",
+        "low": null,
+        "high": null,
+        "point": 3.325,
+        "unit": "USD_bn",
+        "quote": "we now expect $3.325 billion at the midpoint",
+        "ref": "2026Q2:S5",
+        "verified": true
+      },
+      {
+        "metric": "adj_operating_margin",
+        "label": "FY2026 adjusted operating margin",
+        "period": "FY2026",
+        "low": null,
+        "high": null,
+        "point": 23.8,
+        "unit": "pct",
+        "quote": "Adjusted operating margin is expected to be 23.8% at the midpoint",
+        "ref": "2026Q2:S5",
+        "verified": true
+      },
+      {
+        "metric": "adj_free_cash_flow",
+        "label": "FY2026 adjusted free cash flow",
+        "period": "FY2026",
+        "low": null,
+        "high": null,
+        "point": 2.5,
+        "unit": "USD_bn",
+        "quote": "adjusted free cash flow is expected to be $2.5 billion at the midpoint",
+        "ref": "2026Q2:S5",
+        "verified": true
+      },
+      {
+        "metric": "capex",
+        "label": "FY2026 capital expenditures (% of sales)",
+        "period": "FY2026",
+        "low": null,
+        "high": null,
+        "point": 4,
+        "unit": "pct",
+        "quote": "we now expect to be at the high end of our range, approximately 4% of 2026 sales",
+        "ref": "2026Q2:S4",
+        "verified": true
+      },
+      {
+        "metric": "adj_eps",
+        "label": "Q3 adjusted diluted EPS",
+        "period": "2026Q3",
+        "low": null,
+        "high": null,
+        "point": 1.8,
+        "unit": "USD_per_share",
+        "quote": "we are projecting adjusted diluted EPS of $1.80 at the midpoint",
+        "ref": "2026Q2:S5",
+        "verified": true
+      },
+      {
+        "metric": "revenue",
+        "label": "Q3 net sales",
+        "period": "2026Q3",
+        "low": null,
+        "high": null,
+        "point": 3.75,
+        "unit": "USD_bn",
+        "quote": "we expect $3.75 billion at the midpoint",
+        "ref": "2026Q2:S5",
+        "verified": true
+      },
+      {
+        "metric": "organic_revenue_growth",
+        "label": "Q3 organic sales growth",
+        "period": "2026Q3",
+        "low": null,
+        "high": null,
+        "point": 35,
+        "unit": "pct",
+        "quote": "Organic sales growth is expected to be up approximately 35%",
+        "ref": "2026Q2:S5",
+        "verified": true
+      },
+      {
+        "metric": "adj_operating_profit",
+        "label": "Q3 adjusted operating profit",
+        "period": "2026Q3",
+        "low": null,
+        "high": null,
+        "point": 918,
+        "unit": "USD_m",
+        "quote": "Adjusted operating profit is expected to be $918 million at the midpoint",
+        "ref": "2026Q2:S5",
+        "verified": true
+      },
+      {
+        "metric": "adj_operating_margin",
+        "label": "Q3 adjusted operating margin",
+        "period": "2026Q3",
+        "low": null,
+        "high": null,
+        "point": 24.5,
+        "unit": "pct",
+        "quote": "Adjusted operating margin is expected to be 24.5% at the midpoint",
+        "ref": "2026Q2:S5",
+        "verified": true
+      }
+    ],
+    "commitments": [
+      {
+        "id": "C1",
+        "project": "EMEA return to organic growth",
+        "category": "financial_target",
+        "statement": "EMEA expected to return to organic sales growth in the second half of 2026",
+        "target_period": "H2 2026",
+        "target_quarter": "2026Q4",
+        "progress": "on_track",
+        "quote": "We continue to see a strengthening market which supports our position for the region to return to organic sales growth in the second half of 2026.",
+        "ref": "2026Q2:S5",
+        "verified": true
+      },
+      {
+        "id": "C2",
+        "project": "Q2 revenue timing delay recovery",
+        "category": "timeline",
+        "statement": "Americas revenue timing delay from Q2 expected to resolve in the second half of 2026",
+        "target_period": "H2 2026",
+        "target_quarter": "2026Q4",
+        "progress": "new",
+        "quote": "we expect the associated timing delay to resolve in the second half of 2026",
+        "ref": "2026Q2:S5",
+        "verified": true
+      },
+      {
+        "id": "C3",
+        "project": "800V DC sidecar and MV UPS architecture",
+        "category": "launch",
+        "statement": "Under customer validation in 2026 with deployment planned in 2027",
+        "target_period": "2027",
+        "target_quarter": "2027Q4",
+        "progress": "on_track",
+        "quote": "This is under customer validation in 2026 with deployment planned in 2027.",
+        "ref": "2026Q2:S4",
+        "verified": true
+      },
+      {
+        "id": "C4",
+        "project": "800V DC data-hall architecture (MV DC UPS, solid-state transformers)",
+        "category": "launch",
+        "statement": "Customer validation planned 2027 supporting 2028 deployment",
+        "target_period": "2028",
+        "target_quarter": "2028Q4",
+        "progress": "on_track",
+        "quote": "We are active in the development with planned 2027 customer validation supporting 2028 deployment.",
+        "ref": "2026Q2:S4",
+        "verified": true
+      },
+      {
+        "id": "C5",
+        "project": "Thermo King acquisition",
+        "category": "m_and_a",
+        "statement": "Thermo King acquisition closed, strengthening heat-rejection capabilities",
+        "target_period": null,
+        "target_quarter": null,
+        "progress": "delivered",
+        "quote": "we closed the Thermo King acquisition, strengthening our heat-rejection capabilities",
+        "ref": "2026Q2:S6",
+        "verified": true
+      },
+      {
+        "id": "C6",
+        "project": "Thermal-Lube acquisition",
+        "category": "m_and_a",
+        "statement": "Thermal-Lube acquisition closed in April, adding server-side liquid cooling and cold plate expertise",
+        "target_period": "April 2026",
+        "target_quarter": "2026Q2",
+        "progress": "delivered",
+        "quote": "We closed the acquisition of Thermal-Lube in April",
+        "ref": "2026Q2:S6",
+        "verified": true
+      },
+      {
+        "id": "C7",
+        "project": "2026 capex step-up",
+        "category": "capacity",
+        "statement": "Capex at high end of range, approximately 4% of 2026 sales, to expand capacity going into 2027",
+        "target_period": "FY2026",
+        "target_quarter": null,
+        "progress": "new",
+        "quote": "we now expect to be at the high end of our range, approximately 4% of 2026 sales",
+        "ref": "2026Q2:S4",
+        "verified": true
+      }
+    ],
+    "qa": [
+      {
+        "question_id": "Q1",
+        "answer_quality": "answered",
+        "topic": "Timing shifts, complexity",
+        "quote": "So if you think about our H2 guidance, we are not assuming all stars align.",
+        "ref": "2026Q2:S9",
+        "verified": true
+      },
+      {
+        "question_id": "Q2",
+        "answer_quality": "partial",
+        "topic": "Share buyback price",
+        "quote": "I think we always look at it opportunistically, Scott",
+        "ref": "2026Q2:S11",
+        "verified": true
+      },
+      {
+        "question_id": "Q3",
+        "answer_quality": "deflected",
+        "topic": "No question posed",
+        "quote": "Wish you all the best, guys.",
+        "ref": "2026Q2:S12",
+        "verified": true
+      },
+      {
+        "question_id": "Q4",
+        "answer_quality": "answered",
+        "topic": "Pipeline acceleration nature",
+        "quote": "we noticed an acceleration — it is becoming a faster sales cycle.",
+        "ref": "2026Q2:S15",
+        "verified": true
+      },
+      {
+        "question_id": "Q5",
+        "answer_quality": "answered",
+        "topic": "Solid-state transformer status",
+        "quote": "the solid-state transformer work is currently in project development for us.",
+        "ref": "2026Q2:S18",
+        "verified": true
+      },
+      {
+        "question_id": "Q6",
+        "answer_quality": "partial",
+        "topic": "Pushed-out revenue amount",
+        "quote": "On the Vertiv side and the exact amount, we will not be too specific",
+        "ref": "2026Q2:S21",
+        "verified": true
+      },
+      {
+        "question_id": "Q7",
+        "answer_quality": "answered",
+        "topic": "Customer deposits, cash flow",
+        "quote": "Deferred revenue is a read-through in terms of those advanced deposits on orders",
+        "ref": "2026Q2:S25",
+        "verified": true
+      },
+      {
+        "question_id": "Q8",
+        "answer_quality": "deflected",
+        "topic": "No question posed",
+        "quote": "Thank you for those kind words.",
+        "ref": "2026Q2:S26",
+        "verified": true
+      },
+      {
+        "question_id": "Q9",
+        "answer_quality": "partial",
+        "topic": "Progress collections, balance sheet",
+        "quote": "Thermo King did not come with a large balance sheet, so I will answer that first.",
+        "ref": "2026Q2:S29",
+        "verified": true
+      },
+      {
+        "question_id": "Q10",
+        "answer_quality": "partial",
+        "topic": "800V DC content per MW",
+        "quote": "We are pretty convinced about that.",
+        "ref": "2026Q2:S32",
+        "verified": true
+      },
+      {
+        "question_id": "Q11",
+        "answer_quality": "answered",
+        "topic": "Deferred revenue structure",
+        "quote": "It is apples-to-apples, Andrew. No structural change.",
+        "ref": "2026Q2:S35",
+        "verified": true
+      },
+      {
+        "question_id": "Q12",
+        "answer_quality": "partial",
+        "topic": "Second-half ramp confidence",
+        "quote": "I would not use the word disruption.",
+        "ref": "2026Q2:S38",
+        "verified": true
+      },
+      {
+        "question_id": "Q13",
+        "answer_quality": "partial",
+        "topic": "Second-half ramp composition",
+        "quote": "the revenues that were a bit delayed in Q2 are being delivered and deployed in the second half",
+        "ref": "2026Q2:S42",
+        "verified": true
+      },
+      {
+        "question_id": "Q14",
+        "answer_quality": "answered",
+        "topic": "Compare prior-year challenges",
+        "quote": "that was a margin issue, this is a revenue issue, but both are operational execution issues",
+        "ref": "2026Q2:S45",
+        "verified": true
+      },
+      {
+        "question_id": "Q15",
+        "answer_quality": "answered",
+        "topic": "On-time delivery, share risk",
+        "quote": "So the answer is no: this is not changing our perception in the market.",
+        "ref": "2026Q2:S47",
+        "verified": true
+      },
+      {
+        "question_id": "Q16",
+        "answer_quality": "partial",
+        "topic": "M&A pipeline activity",
+        "quote": "Our outlook on M&A does not change from Investor Day.",
+        "ref": "2026Q2:S50",
+        "verified": true
+      },
+      {
+        "question_id": "Q17",
+        "answer_quality": "answered",
+        "topic": "Vertical integration",
+        "quote": "We do not think there are major gaps in vertical integration for what we are doing now",
+        "ref": "2026Q2:S53",
+        "verified": true
+      },
+      {
+        "question_id": "Q18",
+        "answer_quality": "partial",
+        "topic": "800V vs 450V adoption",
+        "quote": "I will not comment on rumors.",
+        "ref": "2026Q2:S56",
+        "verified": true
+      },
+      {
+        "question_id": "Q19",
+        "answer_quality": "answered",
+        "topic": "EMEA outlook and margins",
+        "quote": "We are pretty bullish about EMEA as you saw.",
+        "ref": "2026Q2:S59",
+        "verified": true
+      }
+    ]
+  }
+}

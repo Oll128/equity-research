@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI Physical Capital synthesis (placeholder — investment-picture format to be designed)",
+  "type": "object",
+  "required": ["summary", "tickers_mentioned", "claims"],
+  "additionalProperties": false,
+  "properties": {
+    "summary": {"type": "string"},
+    "tickers_mentioned": {"type": "array", "items": {"type": "string"}},
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["text", "layer"],
+        "additionalProperties": false,
+        "properties": {
+          "text": {"type": "string"},
+          "layer": {"type": ["integer", "null"], "minimum": 1, "maximum": 4}
+        }
+      }
+    }
+  }
+}

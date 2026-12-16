@@ -1,0 +1,263 @@
+{
+  "status": "ok",
+  "error": null,
+  "model": "claude-sonnet-5-5",
+  "built_at": "2026-11-12T22:11:51+00:00",
+  "ticker": "VRT",
+  "quarter": "2026Q3",
+  "fingerprint": "5605e22cd904a145",
+  "candidates": {
+    "C1": [
+      {
+        "record_id": "VRT-2026Q1-C8",
+        "project": "Capacity expansion ramp",
+        "statement": "Much of the added capacity starts to contribute in the second half of 2026.",
+        "target_quarter": "2026Q4",
+        "status": "went-silent",
+        "score": 0.032522
+      },
+      {
+        "record_id": "VRT-2026Q2-C7",
+        "project": "2026 capex step-up",
+        "statement": "Capex at high end of range, approximately 4% of 2026 sales, to expand capacity going into 2027",
+        "target_quarter": null,
+        "status": "new",
+        "score": 0.032018
+      },
+      {
+        "record_id": "VRT-2026Q1-C7",
+        "project": "Full-year incremental margins",
+        "statement": "Overall incremental margins guided in the 30% to 35% range for the year.",
+        "target_quarter": "2026Q4",
+        "status": "went-silent",
+        "score": 0.031025
+      }
+    ],
+    "C2": [
+      {
+        "record_id": "VRT-2026Q1-C4",
+        "project": "EMEA return to growth",
+        "statement": "EMEA expected to return to organic sales growth in the second half of 2026",
+        "target_quarter": "2026Q4",
+        "status": "reiterated",
+        "score": 0.016393
+      },
+      {
+        "record_id": "VRT-2026Q2-C7",
+        "project": "2026 capex step-up",
+        "statement": "Capex at high end of range, approximately 4% of 2026 sales, to expand capacity going into 2027",
+        "target_quarter": null,
+        "status": "new",
+        "score": 0.016129
+      },
+      {
+        "record_id": "VRT-2026Q1-C3",
+        "project": "800-volt DC product launches",
+        "statement": "Under customer validation in 2026 with deployment planned in 2027",
+        "target_quarter": "2027Q4",
+        "status": "delayed",
+        "score": 0.015873
+      }
+    ],
+    "C3": [
+      {
+        "record_id": "VRT-2026Q1-C3",
+        "project": "800-volt DC product launches",
+        "statement": "Under customer validation in 2026 with deployment planned in 2027",
+        "target_quarter": "2027Q4",
+        "status": "delayed",
+        "score": 0.016393
+      },
+      {
+        "record_id": "VRT-2026Q2-C4",
+        "project": "800V DC data-hall architecture (MV DC UPS, solid-state transformers)",
+        "statement": "Customer validation planned 2027 supporting 2028 deployment",
+        "target_quarter": "2028Q4",
+        "status": "new",
+        "score": 0.016129
+      },
+      {
+        "record_id": "VRT-2026Q1-C8",
+        "project": "Capacity expansion ramp",
+        "statement": "Much of the added capacity starts to contribute in the second half of 2026.",
+        "target_quarter": "2026Q4",
+        "status": "went-silent",
+        "score": 0.015873
+      }
+    ],
+    "C4": [
+      {
+        "record_id": "VRT-2026Q1-C8",
+        "project": "Capacity expansion ramp",
+        "statement": "Much of the added capacity starts to contribute in the second half of 2026.",
+        "target_quarter": "2026Q4",
+        "status": "went-silent",
+        "score": 0.016393
+      },
+      {
+        "record_id": "VRT-2026Q1-C4",
+        "project": "EMEA return to growth",
+        "statement": "EMEA expected to return to organic sales growth in the second half of 2026",
+        "target_quarter": "2026Q4",
+        "status": "reiterated",
+        "score": 0.016129
+      },
+      {
+        "record_id": "VRT-2026Q2-C7",
+        "project": "2026 capex step-up",
+        "statement": "Capex at high end of range, approximately 4% of 2026 sales, to expand capacity going into 2027",
+        "target_quarter": null,
+        "status": "new",
+        "score": 0.015873
+      }
+    ],
+    "C5": [
+      {
+        "record_id": "VRT-2026Q1-C3",
+        "project": "800-volt DC product launches",
+        "statement": "Under customer validation in 2026 with deployment planned in 2027",
+        "target_quarter": "2027Q4",
+        "status": "delayed",
+        "score": 0.032787
+      },
+      {
+        "record_id": "VRT-2026Q2-C4",
+        "project": "800V DC data-hall architecture (MV DC UPS, solid-state transformers)",
+        "statement": "Customer validation planned 2027 supporting 2028 deployment",
+        "target_quarter": "2028Q4",
+        "status": "new",
+        "score": 0.032258
+      },
+      {
+        "record_id": "VRT-2026Q2-C2",
+        "project": "Q2 revenue timing delay recovery",
+        "statement": "Americas revenue timing delay from Q2 expected to resolve in the second half of 2026",
+        "target_quarter": "2026Q4",
+        "status": "new",
+        "score": 0.031746
+      }
+    ],
+    "C6": [
+      {
+        "record_id": "VRT-2026Q1-C4",
+        "project": "EMEA return to growth",
+        "statement": "EMEA expected to return to organic sales growth in the second half of 2026",
+        "target_quarter": "2026Q4",
+        "status": "reiterated",
+        "score": 0.032787
+      },
+      {
+        "record_id": "VRT-2026Q1-C5",
+        "project": "2026 orders growth",
+        "statement": "Orders expected to be up year-over-year in 2026.",
+        "target_quarter": "2026Q4",
+        "status": "went-silent",
+        "score": 0.032258
+      },
+      {
+        "record_id": "VRT-2026Q2-C7",
+        "project": "2026 capex step-up",
+        "statement": "Capex at high end of range, approximately 4% of 2026 sales, to expand capacity going into 2027",
+        "target_quarter": null,
+        "status": "new",
+        "score": 0.031746
+      }
+    ],
+    "C7": [
+      {
+        "record_id": "VRT-2026Q1-C7",
+        "project": "Full-year incremental margins",
+        "statement": "Overall incremental margins guided in the 30% to 35% range for the year.",
+        "target_quarter": "2026Q4",
+        "status": "went-silent",
+        "score": 0.032787
+      },
+      {
+        "record_id": "VRT-2026Q1-C8",
+        "project": "Capacity expansion ramp",
+        "statement": "Much of the added capacity starts to contribute in the second half of 2026.",
+        "target_quarter": "2026Q4",
+        "status": "went-silent",
+        "score": 0.032258
+      },
+      {
+        "record_id": "VRT-2026Q2-C2",
+        "project": "Q2 revenue timing delay recovery",
+        "statement": "Americas revenue timing delay from Q2 expected to resolve in the second half of 2026",
+        "target_quarter": "2026Q4",
+        "status": "new",
+        "score": 0.015873
+      }
+    ],
+    "C8": [
+      {
+        "record_id": "VRT-2026Q1-C8",
+        "project": "Capacity expansion ramp",
+        "statement": "Much of the added capacity starts to contribute in the second half of 2026.",
+        "target_quarter": "2026Q4",
+        "status": "went-silent",
+        "score": 0.032787
+      },
+      {
+        "record_id": "VRT-2026Q1-C4",
+        "project": "EMEA return to growth",
+        "statement": "EMEA expected to return to organic sales growth in the second half of 2026",
+        "target_quarter": "2026Q4",
+        "status": "reiterated",
+        "score": 0.032258
+      },
+      {
+        "record_id": "VRT-2026Q2-C7",
+        "project": "2026 capex step-up",
+        "statement": "Capex at high end of range, approximately 4% of 2026 sales, to expand capacity going into 2027",
+        "target_quarter": null,
+        "status": "new",
+        "score": 0.03101
+      }
+    ]
+  },
+  "decisions": {
+    "C1": {
+      "record_id": "VRT-2026Q1-C8",
+      "confidence": 0.45,
+      "reason": "Doubling chiller capacity could be part of the broader capacity ramp, but the candidate is too generic to confirm it is the same promise."
+    },
+    "C2": {
+      "record_id": null,
+      "confidence": 0.2,
+      "reason": "A new Johor factory coming online is not the same as EMEA growth, the capex step-up, or 800V DC launches."
+    },
+    "C3": {
+      "record_id": null,
+      "confidence": 0.05,
+      "reason": "The Utility Innovation Group acquisition is a separate deal and none of the candidates concerns it."
+    },
+    "C4": {
+      "record_id": null,
+      "confidence": 0.05,
+      "reason": "The King Environmental Services acquisition is a separate deal and none of the candidates concerns it."
+    },
+    "C5": {
+      "record_id": "VRT-2026Q1-C3",
+      "confidence": 0.88,
+      "reason": "Same 800V DC product program: customer validation and deployment timeline, now with revenue in 2027 and full native deployment in 2028."
+    },
+    "C6": {
+      "record_id": null,
+      "confidence": 0.15,
+      "reason": "2027 above-market organic growth guidance does not match any listed candidate."
+    },
+    "C7": {
+      "record_id": "VRT-2026Q1-C7",
+      "confidence": 0.85,
+      "reason": "Same 30-35% incremental margin guidance, now framed as a long-term framework rather than a full-year figure."
+    },
+    "C8": {
+      "record_id": null,
+      "confidence": 0.3,
+      "reason": "Slovakia and Ireland expansions are specific projects and the candidates are only generic capacity or capex items."
+    }
+  },
+  "warnings": [],
+  "template_version": "4db41c27f762"
+}

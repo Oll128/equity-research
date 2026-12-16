@@ -1,0 +1,616 @@
+{
+  "as_of": "2026-10-01",
+  "title": "AI Physical Capital Stock Picks",
+  "theme": "AI supply chain & physical buildout",
+  "market_share_caveat": "Market-share estimates differ widely by source — Vertiv is put at 11.3% in one estimate and 3% in another. The ranking of names is more consistent than the numbers.",
+  "sections": [
+    {
+      "id": "data",
+      "label": "Synthesising Data",
+      "kind": "data"
+    },
+    {
+      "id": "grp-supply",
+      "label": "AI Supply Chain",
+      "kind": "group"
+    },
+    {
+      "id": "sc-1",
+      "label": "1 Wafers & materials",
+      "kind": "sc_layer",
+      "layer": 1
+    },
+    {
+      "id": "sc-2",
+      "label": "2 Packaging & test",
+      "kind": "sc_layer",
+      "layer": 2
+    },
+    {
+      "id": "sc-3",
+      "label": "3 Compute & interconnect",
+      "kind": "sc_layer",
+      "layer": 3
+    },
+    {
+      "id": "sc-4",
+      "label": "4 Systems & networking",
+      "kind": "sc_layer",
+      "layer": 4
+    },
+    {
+      "id": "grp-physical",
+      "label": "Physical Buildout",
+      "kind": "group"
+    },
+    {
+      "id": "layer-1",
+      "label": "Cooling 1 — Chip level",
+      "kind": "layer",
+      "layer": 1
+    },
+    {
+      "id": "layer-2",
+      "label": "Cooling 2 — Rack & row",
+      "kind": "layer",
+      "layer": 2
+    },
+    {
+      "id": "layer-3",
+      "label": "Cooling 3 — Facility",
+      "kind": "layer",
+      "layer": 3
+    },
+    {
+      "id": "layer-4",
+      "label": "Cooling 4 — Immersion",
+      "kind": "layer",
+      "layer": 4
+    },
+    {
+      "id": "outlook",
+      "label": "Cooling Chain Outlook",
+      "kind": "outlook"
+    },
+    {
+      "id": "grp-research",
+      "label": "Institutional Analysis",
+      "kind": "group"
+    },
+    {
+      "id": "x-analysts",
+      "label": "X Analysts Views",
+      "kind": "x_analysts"
+    },
+    {
+      "id": "institutional",
+      "label": "Bank Research",
+      "kind": "institutional"
+    },
+    {
+      "id": "investment",
+      "label": "Investment Process",
+      "kind": "placeholder"
+    }
+  ],
+  "layers": [
+    {
+      "number": 1,
+      "name": "Chip level: cold plates & manifolds",
+      "description": "Direct-to-chip liquid cooling — cold plates mounted on GPUs and CPUs, and the manifolds that distribute coolant within the server and rack."
+    },
+    {
+      "number": 2,
+      "name": "Rack & row: CDUs",
+      "description": "Coolant distribution units that move heat from the in-rack liquid loop to the facility water loop, at rack or row scale."
+    },
+    {
+      "number": 3,
+      "name": "Facility: heat rejection",
+      "description": "Chillers, dry coolers, cooling towers and air handlers that reject the data centre's heat to the outside environment."
+    },
+    {
+      "number": 4,
+      "name": "Immersion cooling",
+      "description": "Servers submerged in dielectric fluid (single- or two-phase), replacing air and cold-plate cooling at the hardware level."
+    }
+  ],
+  "tickers": [
+    {
+      "ticker": "3017.TW",
+      "name": "Asia Vital Components Co., Ltd.",
+      "short_name": "AVC",
+      "exchange": "Taiwan Stock Exchange",
+      "currency": "TWD",
+      "layer": 1,
+      "sec_filer": false,
+      "descriptor": "Taiwan thermal-module maker supplying cold plates, manifolds and liquid-cooling modules for AI servers, including Nvidia GB200/GB300 platforms.",
+      "rivals": ["3324.TWO", "6230.TW", "2421.TW", "2308.TW", "6594.T", "VRT", "NVT", "ALFA.ST"]
+    },
+    {
+      "ticker": "3324.TWO",
+      "name": "Auras Technology Co., Ltd.",
+      "short_name": "Auras",
+      "exchange": "Taipei Exchange",
+      "currency": "TWD",
+      "layer": 1,
+      "sec_filer": false,
+      "descriptor": "Taiwan thermal-module maker supplying CPU/GPU cold plates and liquid-cooling modules to server makers, including as an Nvidia partner.",
+      "rivals": ["3017.TW", "6230.TW", "2421.TW", "2308.TW", "6594.T", "VRT", "NVT"]
+    },
+    {
+      "ticker": "2308.TW",
+      "name": "Delta Electronics, Inc.",
+      "short_name": "Delta",
+      "exchange": "Taiwan Stock Exchange",
+      "currency": "TWD",
+      "layer": 1,
+      "sec_filer": false,
+      "descriptor": "Power-electronics and thermal-management supplier; sells CDUs, liquid-cooling and power systems for AI data centres.",
+      "rivals": ["VRT", "SU.PA", "NVT", "3017.TW", "3324.TWO", "6594.T", "ALFA.ST"]
+    },
+    {
+      "ticker": "VRT",
+      "name": "Vertiv Holdings Co",
+      "short_name": "Vertiv",
+      "exchange": "NYSE",
+      "currency": "USD",
+      "layer": 2,
+      "sec_filer": true,
+      "descriptor": "Data-centre power and thermal-management supplier; a leading CDU vendor.",
+      "rivals": ["ETN", "SU.PA", "ABBN.SW", "NVT", "TT", "MOD", "JCI", "HUBB"]
+    },
+    {
+      "ticker": "SU.PA",
+      "name": "Schneider Electric SE",
+      "short_name": "Schneider",
+      "exchange": "Euronext Paris",
+      "currency": "EUR",
+      "layer": 2,
+      "sec_filer": false,
+      "descriptor": "Electrical-distribution and energy-management group; owns Motivair, a leading CDU and liquid-cooling vendor for AI data centres.",
+      "rivals": ["VRT", "ETN", "NVT", "ABBN.SW", "TT", "JCI", "LR.PA"]
+    },
+    {
+      "ticker": "ETN",
+      "name": "Eaton Corporation plc",
+      "short_name": "Eaton",
+      "exchange": "NYSE",
+      "currency": "USD",
+      "layer": 2,
+      "sec_filer": true,
+      "descriptor": "Electrical power-management company; acquired Boyd Thermal (completed March 2026) to add liquid cooling and CDUs for data centres.",
+      "rivals": ["VRT", "SU.PA", "NVT", "ABBN.SW", "HUBB", "TT", "JCI", "SIE.DE"]
+    },
+    {
+      "ticker": "NVT",
+      "name": "nVent Electric plc",
+      "short_name": "nVent",
+      "exchange": "NYSE",
+      "currency": "USD",
+      "layer": 2,
+      "sec_filer": true,
+      "descriptor": "Electrical connection and protection supplier; sells rack- and row-level CDUs and liquid-cooling products for data centres.",
+      "rivals": ["VRT", "ETN", "SU.PA", "TT", "JCI", "HUBB", "LR.PA", "MOD"]
+    },
+    {
+      "ticker": "AAON",
+      "name": "AAON, Inc.",
+      "short_name": "AAON",
+      "exchange": "NASDAQ",
+      "currency": "USD",
+      "layer": 3,
+      "sec_filer": true,
+      "descriptor": "HVAC manufacturer whose BasX business builds facility-scale cooling and heat-rejection equipment for data centres.",
+      "rivals": ["TT", "JCI", "CARR", "VRT", "LII", "MOD", "6367.T"]
+    },
+    {
+      "ticker": "TT",
+      "name": "Trane Technologies plc",
+      "short_name": "Trane",
+      "exchange": "NYSE",
+      "currency": "USD",
+      "layer": 3,
+      "sec_filer": true,
+      "descriptor": "HVAC and thermal-management supplier selling air- and water-cooled chillers, cooling-tower heat-rejection systems, CDUs and plant controls for data centres.",
+      "rivals": ["JCI", "CARR", "VRT", "LII", "MOD", "AAON", "6367.T"]
+    },
+    {
+      "ticker": "JCI",
+      "name": "Johnson Controls International plc",
+      "short_name": "JCI",
+      "exchange": "NYSE",
+      "currency": "USD",
+      "layer": 3,
+      "sec_filer": true,
+      "descriptor": "Building-systems and HVAC supplier whose YORK YVAM/YDAM air-cooled magnetic-bearing chillers target hyperscale and colocation heat rejection.",
+      "rivals": ["TT", "CARR", "VRT", "LII", "MOD", "AAON", "6367.T"]
+    },
+    {
+      "ticker": "CARR",
+      "name": "Carrier Global Corporation",
+      "short_name": "Carrier",
+      "exchange": "NYSE",
+      "currency": "USD",
+      "layer": 3,
+      "sec_filer": true,
+      "descriptor": "HVAC supplier whose QuantumLeap data-centre portfolio bundles AquaEdge air- and water-cooled chillers, CDUs, controls and services.",
+      "rivals": ["TT", "JCI", "VRT", "LII", "MOD", "AAON", "6367.T"]
+    },
+    {
+      "ticker": "6367.T",
+      "name": "Daikin Industries, Ltd.",
+      "short_name": "Daikin",
+      "exchange": "Tokyo Stock Exchange",
+      "currency": "JPY",
+      "layer": 3,
+      "sec_filer": false,
+      "descriptor": "Global HVAC maker whose Daikin Applied unit sells data-centre chillers and air handlers and has bought Alliance Air Products, DDC Solutions and Chilldyne.",
+      "rivals": ["TT", "JCI", "CARR", "VRT", "LII", "6503.T", "MOD"]
+    }
+  ],
+  "ingest": {
+    "accounts": [],
+    "keywords": [],
+    "x_analysts": [
+      "outliercapx",
+      "aleabitoreddit",
+      "investingluc",
+      "alc2022",
+      "CKCapitalxx"
+    ]
+  },
+  "supply_chain": {
+    "title": "AI Supply Chain",
+    "source": "Layer taxonomy and dominant-supplier lists are taken verbatim from section 0.1 of 'SiPh / CPO Supply Chain Deep Dive - v2 (Expansion)', 23 April 2026. Snapshot copied from ~/ai-supply-chain (layers 1-4) on 2026-10-20, plus seven names from the deep-dive table; edits there do not sync.",
+    "cross_layer_rule": "Each company has one layer, which owns its page; also_layers render a cross-link.",
+    "layers": [
+      {
+        "number": 1,
+        "name": "Wafers, substrates and materials",
+        "short": "Wafers & materials",
+        "description": "Wafers, substrates and materials. Economic profile: Oligopolistic; high capex; long qualification cycles.",
+        "economic_profile": "Oligopolistic; high capex; long qualification cycles",
+        "role_of_photonics": "Photonics-SOI wafers, InP/GaAs substrates & epi",
+        "capex_share": "5-10% of AI capex (shared with layer 2), but extraordinary operating leverage on a tiny dollar base"
+      },
+      {
+        "number": 2,
+        "name": "Advanced packaging and test",
+        "short": "Packaging & test",
+        "description": "Advanced packaging and test. Economic profile: Capacity-constrained; qualification lock-in.",
+        "economic_profile": "Capacity-constrained; qualification lock-in",
+        "role_of_photonics": "COUPE is the SiPh packaging platform",
+        "capex_share": "5-10% of AI capex (shared with layer 1); each incremental $1 of CoWoS capacity supports ~$50 of finished system revenue"
+      },
+      {
+        "number": 3,
+        "name": "Compute, memory and interconnect silicon",
+        "short": "Compute & interconnect",
+        "description": "Compute, memory and interconnect silicon. Economic profile: Very high margin at the leaders; merchant InP laser layer sub-scale and capacity-constrained; technology cycle driven.",
+        "economic_profile": "Very high margin at the leaders; merchant InP laser layer sub-scale and capacity-constrained; technology cycle driven",
+        "role_of_photonics": "CPO optical engines, ELS modules, retimers",
+        "capex_share": "35-45% of AI capex. The highest-margin layer."
+      },
+      {
+        "number": 4,
+        "name": "System integration and networking",
+        "short": "Systems & networking",
+        "description": "System integration and networking. Economic profile: Scale-driven margins; increasingly concentrated in Nvidia reference designs.",
+        "economic_profile": "Scale-driven margins; increasingly concentrated in Nvidia reference designs",
+        "role_of_photonics": "Switch-level CPO integration sits here",
+        "capex_share": "15-20% of AI capex"
+      }
+    ],
+    "tickers": [
+      {
+        "ticker": "3436.T",
+        "name": "SUMCO Corporation",
+        "short_name": "SUMCO",
+        "exchange": "Tokyo Stock Exchange",
+        "currency": "JPY",
+        "layer": 1,
+        "also_layers": [],
+        "descriptor": "Second-largest global silicon wafer producer; prime 300mm wafers for logic and memory.",
+        "role": "",
+        "source": "image (SiPh_CPO_Supply_Chain_DeepDive_v2)"
+      },
+      {
+        "ticker": "4063.T",
+        "name": "Shin-Etsu Chemical Co., Ltd.",
+        "short_name": "Shin-Etsu",
+        "exchange": "Tokyo Stock Exchange",
+        "currency": "JPY",
+        "layer": 1,
+        "also_layers": [],
+        "descriptor": "Diversified chemicals and semiconductor materials group; the world's largest supplier of silicon wafers and PVC.",
+        "role": "Largest global silicon wafer producer. Can make SOI wafers but has historically preferred to license Soitec's Smart Cut rather than build competing capacity - the fact that underwrites Soitec's moat.",
+        "source": "ai-supply-chain"
+      },
+      {
+        "ticker": "6488.TWO",
+        "name": "GlobalWafers Co., Ltd.",
+        "short_name": "GlobalWafers",
+        "exchange": "Taipei Exchange",
+        "currency": "TWD",
+        "layer": 1,
+        "also_layers": [],
+        "descriptor": "Taiwan-headquartered silicon wafer manufacturer with fabs across Asia, the US and Europe following the SunEdison Semiconductor and Topsil acquisitions.",
+        "role": "Third-largest silicon wafer maker globally and the other name with latent SOI capability. A Photonics-SOI product line announced on its own IP would be the key falsification of the Soitec monopoly argument.",
+        "source": "ai-supply-chain"
+      },
+      {
+        "ticker": "IQE.L",
+        "name": "IQE plc",
+        "short_name": "IQE",
+        "exchange": "London Stock Exchange (AIM)",
+        "currency": "GBp",
+        "layer": 1,
+        "also_layers": [
+          3
+        ],
+        "descriptor": "Cardiff-based supplier of advanced compound semiconductor epitaxial wafers for photonics, wireless and display end-markets. Note: quoted in pence (GBp), not pounds.",
+        "role": "Outsourced epitaxy supplier for compound semiconductors (GaAs, InP). Sits directly upstream of the InP laser layer that the 2027 CPO ramp makes the binding constraint.",
+        "source": "ai-supply-chain"
+      },
+      {
+        "ticker": "SOI.PA",
+        "name": "Soitec SA",
+        "short_name": "Soitec",
+        "exchange": "Euronext Paris",
+        "currency": "EUR",
+        "layer": 1,
+        "also_layers": [],
+        "descriptor": "Engineered substrates via proprietary Smart Cut technology: RF-SOI, FD-SOI, POI and Photonics-SOI. Currently in a cyclical mobile (RF-SOI) trough while the photonics business inflects.",
+        "role": "Near-monopoly producer of Photonics-SOI 300mm wafers, the industry-standard substrate for silicon photonics mass production at Intel, Tower and GlobalFoundries Fotonix.",
+        "source": "ai-supply-chain"
+      },
+      {
+        "ticker": "AEHR",
+        "name": "Aehr Test Systems",
+        "short_name": "Aehr Test",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "layer": 2,
+        "also_layers": [],
+        "descriptor": "Micro-cap supplier of wafer-level test and burn-in systems, historically levered to silicon carbide for EV and now positioning into AI processors and photonics.",
+        "role": "Wafer-level burn-in. Named in the deep-dive as a SiPh adjacency: silicon photonics and HBM die both need burn-in that Aehr's FOX systems address, and it is small enough that a single design-in moves the numbers.",
+        "source": "ai-supply-chain"
+      },
+      {
+        "ticker": "AMKR",
+        "name": "Amkor Technology, Inc.",
+        "short_name": "Amkor",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "layer": 2,
+        "also_layers": [],
+        "descriptor": "Outsourced semiconductor assembly and test provider with advanced packaging capacity across Korea, Vietnam, the Philippines and a new Arizona facility.",
+        "role": "Largest US-headquartered OSAT. The merchant alternative to TSMC-internal packaging, and a read on whether advanced packaging capacity is spilling outside the foundries.",
+        "source": "ai-supply-chain"
+      },
+      {
+        "ticker": "ASX",
+        "name": "ASE Technology Holding Co., Ltd.",
+        "short_name": "ASE",
+        "exchange": "NYSE",
+        "currency": "USD",
+        "layer": 2,
+        "also_layers": [],
+        "descriptor": "World's largest outsourced semiconductor assembly and test (OSAT) provider; advanced packaging capacity alongside TSMC CoWoS.",
+        "role": "",
+        "source": "image (SiPh_CPO_Supply_Chain_DeepDive_v2)"
+      },
+      {
+        "ticker": "FORM",
+        "name": "FormFactor, Inc.",
+        "short_name": "FormFactor",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "layer": 2,
+        "also_layers": [],
+        "descriptor": "Supplier of probe cards, analytical probes and metrology systems used in wafer-level semiconductor test.",
+        "role": "Probe cards and test systems. HBM and co-packaged optical die both raise test intensity per wafer, so this is a second-derivative read on packaging complexity.",
+        "source": "ai-supply-chain"
+      },
+      {
+        "ticker": "TSM",
+        "name": "Taiwan Semiconductor Manufacturing Company Limited",
+        "short_name": "TSMC",
+        "exchange": "NYSE (ADR)",
+        "currency": "USD",
+        "layer": 2,
+        "also_layers": [
+          3
+        ],
+        "descriptor": "The world's largest dedicated semiconductor foundry. Covered here via its NYSE ADR; note the ADR trades in USD while the underlying 2330.TW trades in TWD.",
+        "role": "Owns CoWoS advanced packaging and the COUPE silicon photonics platform - the de facto SiPh process for both Nvidia and Broadcom. The single most concentrated point in the entire stack.",
+        "source": "ai-supply-chain"
+      },
+      {
+        "ticker": "000660.KS",
+        "name": "SK hynix Inc.",
+        "short_name": "SK Hynix",
+        "exchange": "KOSPI",
+        "currency": "KRW",
+        "layer": 3,
+        "also_layers": [],
+        "descriptor": "Korean memory manufacturer; the leading supplier of high-bandwidth memory for AI accelerators.",
+        "role": "Roughly half of the HBM market and Nvidia's lead memory partner. Included as the purest listed HBM exposure, and as a non-US datapoint for the correlation work.",
+        "source": "ai-supply-chain"
+      },
+      {
+        "ticker": "005930.KS",
+        "name": "Samsung Electronics Co., Ltd.",
+        "short_name": "Samsung",
+        "exchange": "Korea Exchange",
+        "currency": "KRW",
+        "layer": 3,
+        "also_layers": [],
+        "descriptor": "Memory leader (DRAM, HBM) and foundry; HBM supplier to AI accelerators.",
+        "role": "",
+        "source": "image (SiPh_CPO_Supply_Chain_DeepDive_v2)"
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "short_name": "AMD",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "layer": 3,
+        "also_layers": [],
+        "descriptor": "GPU/CPU supplier (Instinct accelerators, EPYC); the main merchant alternative to Nvidia in AI compute.",
+        "role": "",
+        "source": "image (SiPh_CPO_Supply_Chain_DeepDive_v2)"
+      },
+      {
+        "ticker": "AVGO",
+        "name": "Broadcom Inc.",
+        "short_name": "Broadcom",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "layer": 3,
+        "also_layers": [
+          4
+        ],
+        "descriptor": "Merchant switch ASICs, custom AI accelerators for hyperscalers, and infrastructure software. The primary competitive counterweight to Nvidia in AI networking.",
+        "role": "The other CPO principal. Tomahawk 6-Davisson is already in production at Meta, with OFC 2026 reliability data indicating CPO beats pluggables - the datapoint that moved industry acceptance.",
+        "source": "ai-supply-chain"
+      },
+      {
+        "ticker": "COHR",
+        "name": "Coherent Corp.",
+        "short_name": "Coherent",
+        "exchange": "NYSE",
+        "currency": "USD",
+        "layer": 3,
+        "also_layers": [],
+        "descriptor": "Vertically integrated photonics and compound semiconductor group spanning lasers, optical transceivers and materials.",
+        "role": "One of the two at-scale InP laser incumbents, and a direct recipient of Nvidia's ~$4bn combined laser-supply investment in Q1 2026. The incumbent side of the Sivers second-source trade.",
+        "source": "ai-supply-chain"
+      },
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc.",
+        "short_name": "Lumentum",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "layer": 3,
+        "also_layers": [],
+        "descriptor": "Optical and photonic products for cloud datacom and telecom networks, including external laser sources for co-packaged optics.",
+        "role": "The second at-scale InP laser incumbent and co-recipient of the Nvidia investment. Together with Coherent it defines the capacity baseline against which the 2027 laser shortfall is measured.",
+        "source": "ai-supply-chain"
+      },
+      {
+        "ticker": "MRVL",
+        "name": "Marvell Technology, Inc.",
+        "short_name": "Marvell",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "layer": 3,
+        "also_layers": [],
+        "descriptor": "Data infrastructure semiconductors spanning custom compute, electro-optics, storage and networking.",
+        "role": "Optical DSPs, retimers and custom XPUs. The name most directly exposed to the pluggable-versus-CPO question: CPO displaces exactly the DSP content Marvell sells today.",
+        "source": "ai-supply-chain"
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology, Inc.",
+        "short_name": "Micron",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "layer": 3,
+        "also_layers": [],
+        "descriptor": "DRAM, NAND and high-bandwidth memory manufacturer; the only US-headquartered HBM supplier.",
+        "role": "The listed-in-the-US way to own HBM. Memory is the other physically capacity-constrained input alongside packaging and optics.",
+        "source": "ai-supply-chain"
+      },
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA Corporation",
+        "short_name": "Nvidia",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "layer": 3,
+        "also_layers": [
+          4
+        ],
+        "descriptor": "Dominant supplier of AI accelerators, and increasingly of the reference systems and networking around them. Canonical layer 3; also the effective owner of layer 4 through its reference designs.",
+        "role": "The demand-setter for the whole stack. Quantum-X and Spectrum-X bring CPO to the switch; Rubin Ultra brings it to the GPU package in late 2027. Its $4bn commitment to Coherent and Lumentum is the explicit signal that InP laser supply is the binding constraint.",
+        "source": "ai-supply-chain"
+      },
+      {
+        "ticker": "SIVE.ST",
+        "name": "Sivers Semiconductors AB",
+        "short_name": "Sivers",
+        "exchange": "Nasdaq Stockholm",
+        "currency": "SEK",
+        "layer": 1,
+        "also_layers": [3],
+        "descriptor": "Swedish micro-cap with two segments: Photonics (InP lasers for optical comms and sensing) and Wireless (5G mmWave RF). Loss-making, evaluating a dual Nasdaq New York listing.",
+        "role": "Sub-scale InP laser player positioned as a potential qualified second source behind Coherent and Lumentum, via the O-Net and Enablence external light source partnership. Highest asymmetry and highest execution risk in the universe.",
+        "source": "ai-supply-chain"
+      },
+      {
+        "ticker": "ANET",
+        "name": "Arista Networks, Inc.",
+        "short_name": "Arista",
+        "exchange": "NYSE",
+        "currency": "USD",
+        "layer": 4,
+        "also_layers": [],
+        "descriptor": "High-performance datacentre networking; the principal supplier of Ethernet switching to hyperscale AI clusters outside Nvidia's own fabric.",
+        "role": "The merchant Ethernet switching alternative to Nvidia's InfiniBand fabric. Its commentary on CPO adoption timing is the cleanest independent read on whether the 2027 ramp is real.",
+        "source": "ai-supply-chain"
+      },
+      {
+        "ticker": "CSCO",
+        "name": "Cisco Systems, Inc.",
+        "short_name": "Cisco",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "layer": 4,
+        "also_layers": [],
+        "descriptor": "Data-centre switching and networking; Silicon One switch silicon and optics.",
+        "role": "",
+        "source": "image (SiPh_CPO_Supply_Chain_DeepDive_v2)"
+      },
+      {
+        "ticker": "DELL",
+        "name": "Dell Technologies Inc.",
+        "short_name": "Dell",
+        "exchange": "NYSE",
+        "currency": "USD",
+        "layer": 4,
+        "also_layers": [],
+        "descriptor": "Enterprise infrastructure and PC group; the largest builder of Nvidia-based AI server systems, at structurally thin margins.",
+        "role": "The systems integrator that turns Nvidia reference designs into shipped racks. Its AI server backlog is the most-quoted proxy for how fast layer-3 silicon is converting into deployed capacity.",
+        "source": "ai-supply-chain"
+      },
+      {
+        "ticker": "HPE",
+        "name": "Hewlett Packard Enterprise Company",
+        "short_name": "HPE",
+        "exchange": "NYSE",
+        "currency": "USD",
+        "layer": 4,
+        "also_layers": [],
+        "descriptor": "Enterprise servers, AI systems (Cray) and networking (Juniper).",
+        "role": "",
+        "source": "image (SiPh_CPO_Supply_Chain_DeepDive_v2)"
+      },
+      {
+        "ticker": "SMCI",
+        "name": "Super Micro Computer, Inc.",
+        "short_name": "Supermicro",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "layer": 4,
+        "also_layers": [],
+        "descriptor": "AI server and rack-scale system integrator built on Nvidia reference designs.",
+        "role": "",
+        "source": "image (SiPh_CPO_Supply_Chain_DeepDive_v2)"
+      }
+    ]
+  }
+}

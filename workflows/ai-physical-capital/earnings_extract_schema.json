@@ -1,0 +1,108 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Earnings call extraction (one transcript)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["quarter", "metrics", "kpis", "guidance", "commitments", "qa"],
+  "definitions": {
+    "ref": {"type": "string", "pattern": "^20\\d\\dQ[1-4]:S\\d+$"},
+    "unit": {"enum": ["USD_m", "USD_bn", "USD_k", "USD_per_share", "LCY_m", "LCY_bn", "LCY_k", "LCY_100m", "LCY_per_share", "pct", "ratio", "x", "count", "other"]},
+    "metric_key": {"enum": ["revenue", "organic_revenue_growth", "orders_growth", "organic_orders_growth",
+                            "backlog", "book_to_bill", "gross_margin", "adj_operating_profit",
+                            "adj_operating_margin", "operating_margin", "adj_ebitda", "eps", "adj_eps",
+                            "operating_cash_flow", "free_cash_flow", "adj_free_cash_flow", "capex",
+                            "net_leverage"]},
+    "number": {"type": ["number", "null"]}
+  },
+  "properties": {
+    "quarter": {"type": "string", "pattern": "^20\\d\\dQ[1-4]$"},
+    "metrics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["metric", "label", "value", "unit", "basis", "scope", "quote", "ref"],
+        "properties": {
+          "metric": {"$ref": "#/definitions/metric_key"},
+          "label": {"type": "string"},
+          "value": {"type": "number"},
+          "unit": {"$ref": "#/definitions/unit"},
+          "basis": {"enum": ["reported", "adjusted", "organic"]},
+          "scope": {"enum": ["quarter", "year_to_date", "trailing_12m", "point_in_time"]},
+          "quote": {"type": "string"},
+          "ref": {"$ref": "#/definitions/ref"}
+        }
+      }
+    },
+    "kpis": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label", "value", "unit", "quote", "ref"],
+        "properties": {
+          "label": {"type": "string"},
+          "value": {"type": "number"},
+          "unit": {"$ref": "#/definitions/unit"},
+          "quote": {"type": "string"},
+          "ref": {"$ref": "#/definitions/ref"}
+        }
+      }
+    },
+    "guidance": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["metric", "label", "period", "low", "high", "point", "unit", "quote", "ref"],
+        "properties": {
+          "metric": {"$ref": "#/definitions/metric_key"},
+          "label": {"type": "string"},
+          "period": {"type": "string", "pattern": "^(FY20\\d\\d|20\\d\\dQ[1-4])$"},
+          "low": {"$ref": "#/definitions/number"},
+          "high": {"$ref": "#/definitions/number"},
+          "point": {"$ref": "#/definitions/number"},
+          "unit": {"$ref": "#/definitions/unit"},
+          "quote": {"type": "string"},
+          "ref": {"$ref": "#/definitions/ref"}
+        }
+      }
+    },
+    "commitments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "project", "category", "statement", "target_period", "target_quarter", "progress",
+                     "quote", "ref"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^C\\d+$"},
+          "project": {"type": "string"},
+          "category": {"enum": ["launch", "capacity", "m_and_a", "timeline", "financial_target", "partnership",
+                                "capital_return", "other"]},
+          "statement": {"type": "string"},
+          "target_period": {"type": ["string", "null"]},
+          "target_quarter": {"type": ["string", "null"], "pattern": "^20\\d\\dQ[1-4]$"},
+          "progress": {"enum": ["new", "on_track", "delayed", "delivered"]},
+          "quote": {"type": "string"},
+          "ref": {"$ref": "#/definitions/ref"}
+        }
+      }
+    },
+    "qa": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["question_id", "answer_quality", "topic", "quote", "ref"],
+        "properties": {
+          "question_id": {"type": "string", "pattern": "^Q\\d+$"},
+          "answer_quality": {"enum": ["answered", "partial", "deflected"]},
+          "topic": {"type": "string"},
+          "quote": {"type": "string"},
+          "ref": {"$ref": "#/definitions/ref"}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "X analysts daily digest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "day_summary",
+    "supply_chain_takes",
+    "cooling_takes",
+    "other_topics"
+  ],
+  "properties": {
+    "day_summary": {
+      "type": "string"
+    },
+    "supply_chain_takes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "analyst",
+          "text",
+          "tickers",
+          "stance",
+          "layer",
+          "refs"
+        ],
+        "properties": {
+          "analyst": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "tickers": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "stance": {
+            "enum": [
+              "bullish",
+              "bearish",
+              "neutral",
+              "mixed"
+            ]
+          },
+          "layer": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4
+          },
+          "refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "cooling_takes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "analyst",
+          "text",
+          "tickers",
+          "stance",
+          "layer",
+          "refs"
+        ],
+        "properties": {
+          "analyst": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "tickers": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "stance": {
+            "enum": [
+              "bullish",
+              "bearish",
+              "neutral",
+              "mixed"
+            ]
+          },
+          "layer": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1,
+            "maximum": 4
+          },
+          "refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "other_topics": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "topic",
+          "text",
+          "analysts",
+          "refs"
+        ],
+        "properties": {
+          "topic": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "analysts": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

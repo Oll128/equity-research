@@ -1,0 +1,3184 @@
+{
+  "ticker": "VRT",
+  "name": "Vertiv Holdings Co",
+  "quarters": [
+    "2026Q1",
+    "2026Q2",
+    "2026Q3"
+  ],
+  "extracted": [
+    "2026Q1",
+    "2026Q2",
+    "2026Q3"
+  ],
+  "latest": "2026Q3",
+  "status": [
+    {
+      "quarter": "2026Q1",
+      "transcript": "ok",
+      "extraction": "ok",
+      "matches": "no_candidates",
+      "warnings": 1,
+      "error": null
+    },
+    {
+      "quarter": "2026Q2",
+      "transcript": "ok",
+      "extraction": "ok",
+      "matches": "ok",
+      "warnings": 2,
+      "error": null
+    },
+    {
+      "quarter": "2026Q3",
+      "transcript": "ok",
+      "extraction": "ok",
+      "matches": "ok",
+      "warnings": 1,
+      "error": null
+    }
+  ],
+  "metrics": [
+    {
+      "label": "Net sales",
+      "value": 4300.0,
+      "unit": "USD_m",
+      "ref": "2026Q3:S5",
+      "verified": true,
+      "key": "metric:revenue",
+      "quarter": "2026Q3",
+      "latest": 4300.0,
+      "prior": 3274.0,
+      "prior_quarter": "2026Q2",
+      "year_ago": null,
+      "qoq_pct": 31.337813072693944,
+      "qoq_pp": null,
+      "yoy_pct": null,
+      "yoy_pp": null,
+      "note": null,
+      "history": {
+        "2026Q1": 2650.0,
+        "2026Q2": 3274.0,
+        "2026Q3": 4300.0
+      }
+    },
+    {
+      "label": "Organic net sales growth",
+      "value": 55.0,
+      "unit": "pct",
+      "ref": "2026Q3:S5",
+      "verified": true,
+      "key": "metric:organic_revenue_growth",
+      "quarter": "2026Q3",
+      "latest": 55.0,
+      "prior": 18.0,
+      "prior_quarter": "2026Q2",
+      "year_ago": null,
+      "qoq_pct": null,
+      "qoq_pp": 37.0,
+      "yoy_pct": null,
+      "yoy_pp": null,
+      "note": null,
+      "history": {
+        "2026Q1": 23.0,
+        "2026Q2": 18.0,
+        "2026Q3": 55.0
+      }
+    },
+    {
+      "label": "Q3 organic orders growth year on year",
+      "value": 100.0,
+      "unit": "pct",
+      "ref": "2026Q3:S4",
+      "verified": true,
+      "key": "metric:organic_orders_growth",
+      "quarter": "2026Q3",
+      "latest": 100.0,
+      "prior": null,
+      "prior_quarter": null,
+      "year_ago": null,
+      "qoq_pct": null,
+      "qoq_pp": null,
+      "yoy_pct": null,
+      "yoy_pp": null,
+      "note": "not reported in 2026Q2",
+      "history": {
+        "2026Q3": 100.0
+      }
+    },
+    {
+      "label": "Adjusted operating margin",
+      "value": 25.2,
+      "unit": "pct",
+      "ref": "2026Q3:S5",
+      "verified": true,
+      "key": "metric:adj_operating_margin",
+      "quarter": "2026Q3",
+      "latest": 25.2,
+      "prior": 22.6,
+      "prior_quarter": "2026Q2",
+      "year_ago": null,
+      "qoq_pct": null,
+      "qoq_pp": 2.6,
+      "yoy_pct": null,
+      "yoy_pp": null,
+      "note": null,
+      "history": {
+        "2026Q1": 20.8,
+        "2026Q2": 22.6,
+        "2026Q3": 25.2
+      }
+    },
+    {
+      "label": "Adjusted operating profit",
+      "value": 1100.0,
+      "unit": "USD_m",
+      "ref": "2026Q3:S5",
+      "verified": true,
+      "key": "metric:adj_operating_profit",
+      "quarter": "2026Q3",
+      "latest": 1100.0,
+      "prior": 738.0,
+      "prior_quarter": "2026Q2",
+      "year_ago": null,
+      "qoq_pct": 49.05149051490514,
+      "qoq_pp": null,
+      "yoy_pct": null,
+      "yoy_pp": null,
+      "note": null,
+      "history": {
+        "2026Q1": 551.0,
+        "2026Q2": 738.0,
+        "2026Q3": 1100.0
+      }
+    },
+    {
+      "label": "Adjusted diluted EPS",
+      "value": 2.21,
+      "unit": "USD_per_share",
+      "ref": "2026Q3:S5",
+      "verified": true,
+      "key": "metric:adj_eps",
+      "quarter": "2026Q3",
+      "latest": 2.21,
+      "prior": 1.52,
+      "prior_quarter": "2026Q2",
+      "year_ago": null,
+      "qoq_pct": 45.39473684210527,
+      "qoq_pp": null,
+      "yoy_pct": null,
+      "yoy_pp": null,
+      "note": null,
+      "history": {
+        "2026Q1": 1.17,
+        "2026Q2": 1.52,
+        "2026Q3": 2.21
+      }
+    },
+    {
+      "label": "Adjusted free cash flow",
+      "value": 652.0,
+      "unit": "USD_m",
+      "ref": "2026Q3:S5",
+      "verified": true,
+      "key": "metric:adj_free_cash_flow",
+      "quarter": "2026Q3",
+      "latest": 652.0,
+      "prior": 925.0,
+      "prior_quarter": "2026Q2",
+      "year_ago": null,
+      "qoq_pct": -29.513513513513512,
+      "qoq_pp": null,
+      "yoy_pct": null,
+      "yoy_pp": null,
+      "note": null,
+      "history": {
+        "2026Q1": 653.0,
+        "2026Q2": 925.0,
+        "2026Q3": 652.0
+      }
+    },
+    {
+      "label": "Net leverage",
+      "value": -0.2,
+      "unit": "x",
+      "ref": "2026Q3:S5",
+      "verified": false,
+      "key": "metric:net_leverage",
+      "quarter": "2026Q3",
+      "latest": -0.2,
+      "prior": -0.1,
+      "prior_quarter": "2026Q2",
+      "year_ago": null,
+      "qoq_pct": 100.0,
+      "qoq_pp": null,
+      "yoy_pct": null,
+      "yoy_pp": null,
+      "note": null,
+      "history": {
+        "2026Q1": 0.2,
+        "2026Q2": -0.1,
+        "2026Q3": -0.2
+      }
+    },
+    {
+      "label": "Americas organic sales growth",
+      "value": 66.0,
+      "unit": "pct",
+      "ref": "2026Q3:S5",
+      "verified": true,
+      "key": "kpi:americas organic sales growth",
+      "quarter": "2026Q3",
+      "latest": 66.0,
+      "prior": null,
+      "prior_quarter": null,
+      "year_ago": null,
+      "qoq_pct": null,
+      "qoq_pp": null,
+      "yoy_pct": null,
+      "yoy_pp": null,
+      "note": "not reported in 2026Q2",
+      "history": {
+        "2026Q3": 66.0
+      }
+    },
+    {
+      "label": "APAC organic sales growth",
+      "value": 48.0,
+      "unit": "pct",
+      "ref": "2026Q3:S5",
+      "verified": true,
+      "key": "kpi:apac organic sales growth",
+      "quarter": "2026Q3",
+      "latest": 48.0,
+      "prior": null,
+      "prior_quarter": null,
+      "year_ago": null,
+      "qoq_pct": null,
+      "qoq_pp": null,
+      "yoy_pct": null,
+      "yoy_pp": null,
+      "note": "not reported in 2026Q2",
+      "history": {
+        "2026Q3": 48.0
+      }
+    },
+    {
+      "label": "EMEA organic sales growth",
+      "value": 19.0,
+      "unit": "pct",
+      "ref": "2026Q3:S5",
+      "verified": true,
+      "key": "kpi:emea organic sales growth",
+      "quarter": "2026Q3",
+      "latest": 19.0,
+      "prior": null,
+      "prior_quarter": null,
+      "year_ago": null,
+      "qoq_pct": null,
+      "qoq_pp": null,
+      "yoy_pct": null,
+      "yoy_pp": null,
+      "note": "not reported in 2026Q2",
+      "history": {
+        "2026Q3": 19.0
+      }
+    },
+    {
+      "label": "Net sales growth year on year",
+      "value": 61.0,
+      "unit": "pct",
+      "ref": "2026Q3:S4",
+      "verified": true,
+      "key": "kpi:net sales growth year on year",
+      "quarter": "2026Q3",
+      "latest": 61.0,
+      "prior": null,
+      "prior_quarter": null,
+      "year_ago": null,
+      "qoq_pct": null,
+      "qoq_pp": null,
+      "yoy_pct": null,
+      "yoy_pp": null,
+      "note": "not reported in 2026Q2",
+      "history": {
+        "2026Q3": 61.0
+      }
+    },
+    {
+      "label": "Americas adjusted operating margin",
+      "value": 29.4,
+      "unit": "pct",
+      "ref": "2026Q3:S5",
+      "verified": true,
+      "key": "kpi:americas adjusted operating margin",
+      "quarter": "2026Q3",
+      "latest": 29.4,
+      "prior": null,
+      "prior_quarter": null,
+      "year_ago": null,
+      "qoq_pct": null,
+      "qoq_pp": null,
+      "yoy_pct": null,
+      "yoy_pp": null,
+      "note": "not reported in 2026Q2",
+      "history": {
+        "2026Q3": 29.4
+      }
+    },
+    {
+      "label": "APAC adjusted operating margin",
+      "value": 17.0,
+      "unit": "pct",
+      "ref": "2026Q3:S5",
+      "verified": true,
+      "key": "kpi:apac adjusted operating margin",
+      "quarter": "2026Q3",
+      "latest": 17.0,
+      "prior": null,
+      "prior_quarter": null,
+      "year_ago": null,
+      "qoq_pct": null,
+      "qoq_pp": null,
+      "yoy_pct": null,
+      "yoy_pp": null,
+      "note": "not reported in 2026Q2",
+      "history": {
+        "2026Q3": 17.0
+      }
+    },
+    {
+      "label": "EMEA adjusted operating margin",
+      "value": 28.0,
+      "unit": "pct",
+      "ref": "2026Q3:S5",
+      "verified": true,
+      "key": "kpi:emea adjusted operating margin",
+      "quarter": "2026Q3",
+      "latest": 28.0,
+      "prior": null,
+      "prior_quarter": null,
+      "year_ago": null,
+      "qoq_pct": null,
+      "qoq_pp": null,
+      "yoy_pct": null,
+      "yoy_pp": null,
+      "note": "not reported in 2026Q2",
+      "history": {
+        "2026Q3": 28.0
+      }
+    },
+    {
+      "label": "Q2 delayed revenue recovered in Q3",
+      "value": 100.0,
+      "unit": "USD_m",
+      "ref": "2026Q3:S15",
+      "verified": true,
+      "key": "kpi:q2 delayed revenue recovered in q3",
+      "quarter": "2026Q3",
+      "latest": 100.0,
+      "prior": null,
+      "prior_quarter": null,
+      "year_ago": null,
+      "qoq_pct": null,
+      "qoq_pp": null,
+      "yoy_pct": null,
+      "yoy_pp": null,
+      "note": "not reported in 2026Q2",
+      "history": {
+        "2026Q3": 100.0
+      }
+    },
+    {
+      "label": "Order-to-backlog coverage window (months, low end)",
+      "value": 12.0,
+      "unit": "count",
+      "ref": "2026Q3:S54",
+      "verified": true,
+      "key": "kpi:order-to-backlog coverage window (months, low end)",
+      "quarter": "2026Q3",
+      "latest": 12.0,
+      "prior": null,
+      "prior_quarter": null,
+      "year_ago": null,
+      "qoq_pct": null,
+      "qoq_pp": null,
+      "yoy_pct": null,
+      "yoy_pp": null,
+      "note": "not reported in 2026Q2",
+      "history": {
+        "2026Q3": 12.0
+      }
+    }
+  ],
+  "missing": [
+    {
+      "key": "kpi:americas organic growth",
+      "label": "Americas organic growth",
+      "last_quarter": "2026Q2",
+      "last_value": 21.0,
+      "unit": "pct",
+      "ref": "2026Q2:S5"
+    },
+    {
+      "key": "kpi:apac organic growth",
+      "label": "APAC organic growth",
+      "last_quarter": "2026Q2",
+      "last_value": 26.0,
+      "unit": "pct",
+      "ref": "2026Q2:S5"
+    },
+    {
+      "key": "kpi:emea organic growth",
+      "label": "EMEA organic growth",
+      "last_quarter": "2026Q2",
+      "last_value": -2.0,
+      "unit": "pct",
+      "ref": "2026Q2:S5"
+    },
+    {
+      "key": "kpi:free cash flow conversion",
+      "label": "Free cash flow conversion",
+      "last_quarter": "2026Q2",
+      "last_value": 150.0,
+      "unit": "pct",
+      "ref": "2026Q2:S4"
+    },
+    {
+      "key": "kpi:net sales growth",
+      "label": "Net sales growth",
+      "last_quarter": "2026Q2",
+      "last_value": 24.0,
+      "unit": "pct",
+      "ref": "2026Q2:S4"
+    }
+  ],
+  "guidance": [
+    {
+      "metric": "revenue",
+      "label": "FY2026 net sales",
+      "period": "FY2026",
+      "unit": "USD_m",
+      "low": null,
+      "high": null,
+      "point": 14700.0,
+      "mid": 14700.0,
+      "ref": "2026Q3:S5",
+      "verified": true,
+      "prior_quarter": "2026Q2",
+      "prior_low": null,
+      "prior_high": null,
+      "prior_mid": 14000.0,
+      "prior_ref": "2026Q2:S5",
+      "mid_change_pct": 5.000000000000004,
+      "note": null,
+      "verdict": "raised"
+    },
+    {
+      "metric": "organic_revenue_growth",
+      "label": "FY2026 organic sales growth",
+      "period": "FY2026",
+      "unit": "pct",
+      "low": null,
+      "high": null,
+      "point": 38.0,
+      "mid": 38.0,
+      "ref": "2026Q3:S5",
+      "verified": true,
+      "prior_quarter": "2026Q2",
+      "prior_low": null,
+      "prior_high": null,
+      "prior_mid": 31.0,
+      "prior_ref": "2026Q2:S5",
+      "mid_change_pct": 22.580645161290324,
+      "note": null,
+      "verdict": "raised"
+    },
+    {
+      "metric": "adj_eps",
+      "label": "FY2026 adjusted diluted EPS",
+      "period": "FY2026",
+      "unit": "USD_per_share",
+      "low": null,
+      "high": null,
+      "point": 7.15,
+      "mid": 7.15,
+      "ref": "2026Q3:S5",
+      "verified": true,
+      "prior_quarter": "2026Q2",
+      "prior_low": 6.65,
+      "prior_high": 6.75,
+      "prior_mid": 6.7,
+      "prior_ref": "2026Q2:S5",
+      "mid_change_pct": 6.7164179104477695,
+      "note": null,
+      "verdict": "raised"
+    },
+    {
+      "metric": "adj_operating_profit",
+      "label": "FY2026 adjusted operating profit",
+      "period": "FY2026",
+      "unit": "USD_m",
+      "low": null,
+      "high": null,
+      "point": 3500.0,
+      "mid": 3500.0,
+      "ref": "2026Q3:S5",
+      "verified": true,
+      "prior_quarter": "2026Q2",
+      "prior_low": null,
+      "prior_high": null,
+      "prior_mid": 3325.0,
+      "prior_ref": "2026Q2:S5",
+      "mid_change_pct": 5.263157894736836,
+      "note": null,
+      "verdict": "raised"
+    },
+    {
+      "metric": "adj_operating_margin",
+      "label": "FY2026 adjusted operating margin",
+      "period": "FY2026",
+      "unit": "pct",
+      "low": null,
+      "high": null,
+      "point": 24.0,
+      "mid": 24.0,
+      "ref": "2026Q3:S5",
+      "verified": true,
+      "prior_quarter": "2026Q2",
+      "prior_low": null,
+      "prior_high": null,
+      "prior_mid": 23.8,
+      "prior_ref": "2026Q2:S5",
+      "mid_change_pct": 0.8403361344537785,
+      "note": null,
+      "verdict": "raised"
+    },
+    {
+      "metric": "adj_free_cash_flow",
+      "label": "FY2026 adjusted free cash flow",
+      "period": "FY2026",
+      "unit": "USD_m",
+      "low": null,
+      "high": null,
+      "point": 2700.0,
+      "mid": 2700.0,
+      "ref": "2026Q3:S5",
+      "verified": true,
+      "prior_quarter": "2026Q2",
+      "prior_low": null,
+      "prior_high": null,
+      "prior_mid": 2500.0,
+      "prior_ref": "2026Q2:S5",
+      "mid_change_pct": 8.000000000000007,
+      "note": null,
+      "verdict": "raised"
+    },
+    {
+      "metric": "adj_eps",
+      "label": "Q4 adjusted diluted EPS",
+      "period": "2026Q4",
+      "unit": "USD_per_share",
+      "low": null,
+      "high": null,
+      "point": 2.25,
+      "mid": 2.25,
+      "ref": "2026Q3:S5",
+      "verified": true,
+      "prior_quarter": null,
+      "prior_low": null,
+      "prior_high": null,
+      "prior_mid": null,
+      "prior_ref": null,
+      "mid_change_pct": null,
+      "note": null,
+      "verdict": "initiated"
+    },
+    {
+      "metric": "revenue",
+      "label": "Q4 net sales",
+      "period": "2026Q4",
+      "unit": "USD_m",
+      "low": null,
+      "high": null,
+      "point": 4400.0,
+      "mid": 4400.0,
+      "ref": "2026Q3:S5",
+      "verified": true,
+      "prior_quarter": null,
+      "prior_low": null,
+      "prior_high": null,
+      "prior_mid": null,
+      "prior_ref": null,
+      "mid_change_pct": null,
+      "note": null,
+      "verdict": "initiated"
+    },
+    {
+      "metric": "organic_revenue_growth",
+      "label": "Q4 organic sales growth",
+      "period": "2026Q4",
+      "unit": "pct",
+      "low": null,
+      "high": null,
+      "point": 50.0,
+      "mid": 50.0,
+      "ref": "2026Q3:S5",
+      "verified": true,
+      "prior_quarter": null,
+      "prior_low": null,
+      "prior_high": null,
+      "prior_mid": null,
+      "prior_ref": null,
+      "mid_change_pct": null,
+      "note": null,
+      "verdict": "initiated"
+    },
+    {
+      "metric": "adj_operating_profit",
+      "label": "Q4 adjusted operating profit",
+      "period": "2026Q4",
+      "unit": "USD_m",
+      "low": null,
+      "high": null,
+      "point": 1100.0,
+      "mid": 1100.0,
+      "ref": "2026Q3:S5",
+      "verified": true,
+      "prior_quarter": null,
+      "prior_low": null,
+      "prior_high": null,
+      "prior_mid": null,
+      "prior_ref": null,
+      "mid_change_pct": null,
+      "note": null,
+      "verdict": "initiated"
+    },
+    {
+      "metric": "adj_operating_margin",
+      "label": "Q4 adjusted operating margin",
+      "period": "2026Q4",
+      "unit": "pct",
+      "low": null,
+      "high": null,
+      "point": 25.8,
+      "mid": 25.8,
+      "ref": "2026Q3:S5",
+      "verified": true,
+      "prior_quarter": null,
+      "prior_low": null,
+      "prior_high": null,
+      "prior_mid": null,
+      "prior_ref": null,
+      "mid_change_pct": null,
+      "note": null,
+      "verdict": "initiated"
+    },
+    {
+      "metric": "capex",
+      "label": "FY2026 capital expenditures (% of sales)",
+      "period": "FY2026",
+      "unit": "pct",
+      "low": null,
+      "high": null,
+      "point": null,
+      "mid": null,
+      "ref": null,
+      "verified": null,
+      "prior_quarter": "2026Q2",
+      "prior_low": null,
+      "prior_high": null,
+      "prior_mid": 4.0,
+      "prior_ref": "2026Q2:S4",
+      "mid_change_pct": null,
+      "verdict": "not repeated",
+      "note": null
+    }
+  ],
+  "tone_series": [
+    {
+      "prepared": {
+        "words": 2751,
+        "hedge": 7,
+        "caution": 11,
+        "hedge_per_k": 2.544529262086514,
+        "caution_per_k": 3.9985459832788077
+      },
+      "qa": {
+        "words": 2634,
+        "hedge": 17,
+        "caution": 5,
+        "hedge_per_k": 6.454062262718299,
+        "caution_per_k": 1.8982536066818527
+      },
+      "questions": 22,
+      "closing_remarks": 0,
+      "deflected": 1,
+      "partial": 8,
+      "deflections": [
+        {
+          "question_id": "Q16",
+          "quality": "deflected",
+          "analyst": "Deane Dray",
+          "topic": "Modular liquid cooling uptake",
+          "quote": "Can you help me a little bit, Deane, because we have a very robust portfolio.",
+          "ref": "2026Q1:S52",
+          "verified": true
+        },
+        {
+          "question_id": "Q1",
+          "quality": "partial",
+          "analyst": "Scott Davis",
+          "topic": "Prefab market TAM",
+          "quote": "Clearly, that is a concentrator of opportunity for us because prefabrication is, for us, an established Vertiv technology solution.",
+          "ref": "2026Q1:S9",
+          "verified": true
+        },
+        {
+          "question_id": "Q10",
+          "quality": "partial",
+          "analyst": "Andrew Kaplowitz",
+          "topic": "Hyperscale versus enterprise",
+          "quote": "We see enterprise starting to adopt AI; when that becomes visible as a separate growth vector above the levels we've shared is something we'll elaborate in May, but it's probably a little further out.",
+          "ref": "2026Q1:S35",
+          "verified": true
+        },
+        {
+          "question_id": "Q12",
+          "quality": "partial",
+          "analyst": "Amit Mehrotra",
+          "topic": "Pipeline evolution",
+          "quote": "we were vocal about the strength of the pipeline before, and we remain vocal about its strength at the end of Q1.",
+          "ref": "2026Q1:S41",
+          "verified": true
+        },
+        {
+          "question_id": "Q13",
+          "quality": "partial",
+          "analyst": "Amit Mehrotra",
+          "topic": "Order duration complexion",
+          "quote": "You're talking about backlog, correct?",
+          "ref": "2026Q1:S43",
+          "verified": true
+        },
+        {
+          "question_id": "Q17",
+          "quality": "partial",
+          "analyst": "Deane Dray",
+          "topic": "Standard modular liquid cooling",
+          "quote": "SmartRun is extremely successful, and I think we have done our part again to change the way the industry works.",
+          "ref": "2026Q1:S54",
+          "verified": true
+        },
+        {
+          "question_id": "Q2",
+          "quality": "partial",
+          "analyst": "Scott Davis",
+          "topic": "Manufacturing productivity levels",
+          "quote": "I wouldn't go down the path of exactly comparing.",
+          "ref": "2026Q1:S11",
+          "verified": true
+        },
+        {
+          "question_id": "Q22",
+          "quality": "partial",
+          "analyst": "Andrew Buscaglia",
+          "topic": "Acquisition size and strategy",
+          "quote": "We didn't disclose the size of the businesses or the purchase prices.",
+          "ref": "2026Q1:S68",
+          "verified": true
+        },
+        {
+          "question_id": "Q4",
+          "quality": "partial",
+          "analyst": "Jeff Sprague",
+          "topic": "Service growth capacity",
+          "quote": "we're satisfied with the trajectory of services, and that's true for both the project services and the life cycle services.",
+          "ref": "2026Q1:S18",
+          "verified": true
+        }
+      ],
+      "topics": {
+        "AI / data-centre demand": 17,
+        "Liquid cooling": 11,
+        "Orders & backlog": 40,
+        "Pricing": 2,
+        "Margins": 26,
+        "Capacity expansion": 44,
+        "M&A": 8,
+        "Tariffs & trade": 16,
+        "Supply chain": 11,
+        "Power & grid": 15,
+        "Services": 18,
+        "Regions: China / EMEA": 26,
+        "Capital return": 12
+      },
+      "hedge_quotes": [
+        {
+          "text": "These forward-looking statements are subject to material risks and uncertainties that could cause actual results to differ materially from those in the forward-looking statements.",
+          "hedges": 2,
+          "ref": "2026Q1:S2",
+          "section": "prepared"
+        },
+        {
+          "text": "No, I think you'd probably point to what we're seeing from our own overall incremental margins.",
+          "hedges": 2,
+          "ref": "2026Q1:S21",
+          "section": "qa"
+        },
+        {
+          "text": "We see enterprise starting to adopt AI; when that becomes visible as a separate growth vector above the levels we've shared is something we'll elaborate in May, but it's probably a little further out.",
+          "hedges": 2,
+          "ref": "2026Q1:S35",
+          "section": "qa"
+        }
+      ],
+      "quarter": "2026Q1",
+      "graded": true
+    },
+    {
+      "prepared": {
+        "words": 3158,
+        "hedge": 6,
+        "caution": 6,
+        "hedge_per_k": 1.8999366687777075,
+        "caution_per_k": 1.8999366687777075
+      },
+      "qa": {
+        "words": 2455,
+        "hedge": 18,
+        "caution": 4,
+        "hedge_per_k": 7.3319755600814664,
+        "caution_per_k": 1.629327902240326
+      },
+      "questions": 17,
+      "closing_remarks": 2,
+      "deflected": 0,
+      "partial": 8,
+      "deflections": [
+        {
+          "question_id": "Q10",
+          "quality": "partial",
+          "analyst": "Andrew Kaplowitz",
+          "topic": "800V DC content per MW",
+          "quote": "We are pretty convinced about that.",
+          "ref": "2026Q2:S32",
+          "verified": true
+        },
+        {
+          "question_id": "Q12",
+          "quality": "partial",
+          "analyst": "Christopher Snyder",
+          "topic": "Second-half ramp confidence",
+          "quote": "I would not use the word disruption.",
+          "ref": "2026Q2:S38",
+          "verified": true
+        },
+        {
+          "question_id": "Q13",
+          "quality": "partial",
+          "analyst": "Nicole DeBlase",
+          "topic": "Second-half ramp composition",
+          "quote": "the revenues that were a bit delayed in Q2 are being delivered and deployed in the second half",
+          "ref": "2026Q2:S42",
+          "verified": true
+        },
+        {
+          "question_id": "Q16",
+          "quality": "partial",
+          "analyst": "Mark Delaney",
+          "topic": "M&A pipeline activity",
+          "quote": "Our outlook on M&A does not change from Investor Day.",
+          "ref": "2026Q2:S50",
+          "verified": true
+        },
+        {
+          "question_id": "Q18",
+          "quality": "partial",
+          "analyst": "Anand Baruah",
+          "topic": "800V vs 450V adoption",
+          "quote": "I will not comment on rumors.",
+          "ref": "2026Q2:S56",
+          "verified": true
+        },
+        {
+          "question_id": "Q2",
+          "quality": "partial",
+          "analyst": "Scott Davis",
+          "topic": "Share buyback price",
+          "quote": "I think we always look at it opportunistically, Scott",
+          "ref": "2026Q2:S11",
+          "verified": true
+        },
+        {
+          "question_id": "Q6",
+          "quality": "partial",
+          "analyst": "Amit Daryanani",
+          "topic": "Pushed-out revenue amount",
+          "quote": "On the Vertiv side and the exact amount, we will not be too specific",
+          "ref": "2026Q2:S21",
+          "verified": true
+        },
+        {
+          "question_id": "Q9",
+          "quality": "partial",
+          "analyst": "Nigel Coe",
+          "topic": "Progress collections, balance sheet",
+          "quote": "Thermo King did not come with a large balance sheet, so I will answer that first.",
+          "ref": "2026Q2:S29",
+          "verified": true
+        }
+      ],
+      "topics": {
+        "AI / data-centre demand": 15,
+        "Liquid cooling": 6,
+        "Orders & backlog": 23,
+        "Pricing": 1,
+        "Margins": 27,
+        "Capacity expansion": 24,
+        "M&A": 8,
+        "Tariffs & trade": 3,
+        "Supply chain": 18,
+        "Power & grid": 19,
+        "Services": 7,
+        "Regions: China / EMEA": 22,
+        "Capital return": 5
+      },
+      "hedge_quotes": [
+        {
+          "text": "Forward-looking statements are subject to material risks and uncertainties that could cause actual results to differ materially from those in the forward-looking statements.",
+          "hedges": 2,
+          "ref": "2026Q2:S2",
+          "section": "prepared"
+        },
+        {
+          "text": "As we shared in May and earlier today, we believe adoption of 800V will be gradual but convincing.",
+          "hedges": 2,
+          "ref": "2026Q2:S56",
+          "section": "qa"
+        },
+        {
+          "text": "Any forward-looking statements that we make today are based on assumptions that we believe to be reasonable as of this date.",
+          "hedges": 1,
+          "ref": "2026Q2:S2",
+          "section": "prepared"
+        }
+      ],
+      "quarter": "2026Q2",
+      "graded": true
+    },
+    {
+      "prepared": {
+        "words": 2925,
+        "hedge": 8,
+        "caution": 4,
+        "hedge_per_k": 2.735042735042735,
+        "caution_per_k": 1.3675213675213675
+      },
+      "qa": {
+        "words": 3474,
+        "hedge": 23,
+        "caution": 3,
+        "hedge_per_k": 6.620610247553253,
+        "caution_per_k": 0.8635578583765112
+      },
+      "questions": 17,
+      "closing_remarks": 6,
+      "deflected": 0,
+      "partial": 8,
+      "deflections": [
+        {
+          "question_id": "Q1",
+          "quality": "partial",
+          "analyst": "Amit Daryanani",
+          "topic": "Orders strength, market share",
+          "quote": "Is it catch-up? We are not talking about catch-up here. We are talking about orders.",
+          "ref": "2026Q3:S9",
+          "verified": true
+        },
+        {
+          "question_id": "Q10",
+          "quality": "partial",
+          "analyst": "Tobey Okwara",
+          "topic": "Inventory, liquid cooling mix",
+          "quote": "It is definitely to support the go-forward growth, but it is also to ensure that we have the right level of resiliency",
+          "ref": "2026Q3:S36",
+          "verified": true
+        },
+        {
+          "question_id": "Q13",
+          "quality": "partial",
+          "analyst": "Luke Junk",
+          "topic": "800-volt launch industrialization",
+          "quote": "it is really a combination of customers, either hyperscalers or partners on the silicon side. But I will not be much more specific on that.",
+          "ref": "2026Q3:S46",
+          "verified": true
+        },
+        {
+          "question_id": "Q19",
+          "quality": "partial",
+          "analyst": "Andrew Buscaglia",
+          "topic": "2027 margin setup",
+          "quote": "I will not specifically comment on 2027 until we provide guidance for that at the end of next quarter.",
+          "ref": "2026Q3:S59",
+          "verified": true
+        },
+        {
+          "question_id": "Q2",
+          "quality": "partial",
+          "analyst": "Scott Davis",
+          "topic": "Product quality concerns",
+          "quote": "But when we look at the quality data, we are optimistic about what we see.",
+          "ref": "2026Q3:S12",
+          "verified": true
+        },
+        {
+          "question_id": "Q3",
+          "quality": "partial",
+          "analyst": "Charles Stephen Tusa",
+          "topic": "Supply chain, 2027 CapEx",
+          "quote": "we will not highlight 2027 now from an outlook on what our percentage of CapEx would be.",
+          "ref": "2026Q3:S15",
+          "verified": true
+        },
+        {
+          "question_id": "Q5",
+          "quality": "partial",
+          "analyst": "Andrew Obin",
+          "topic": "Services attach rates",
+          "quote": "we will not go into details of attach rates, but let's talk directionally.",
+          "ref": "2026Q3:S22",
+          "verified": true
+        },
+        {
+          "question_id": "Q9",
+          "quality": "partial",
+          "analyst": "Amit Mehrotra",
+          "topic": "Q4 guide, 2027 growth",
+          "quote": "We will not comment on 2027 and where it is going to go.",
+          "ref": "2026Q3:S32",
+          "verified": true
+        }
+      ],
+      "topics": {
+        "AI / data-centre demand": 19,
+        "Liquid cooling": 5,
+        "Orders & backlog": 45,
+        "Pricing": 0,
+        "Margins": 31,
+        "Capacity expansion": 44,
+        "M&A": 2,
+        "Tariffs & trade": 1,
+        "Supply chain": 4,
+        "Power & grid": 17,
+        "Services": 9,
+        "Regions: China / EMEA": 26,
+        "Capital return": 12
+      },
+      "hedge_quotes": [
+        {
+          "text": "These statements are subject to material risks and uncertainties that could cause actual results to differ materially from those in the forward-looking statements.",
+          "hedges": 2,
+          "ref": "2026Q3:S2",
+          "section": "prepared"
+        },
+        {
+          "text": "If you go back to the market model that we shared with you in May, we believe that it is pretty intact in terms of the outlook for the market.",
+          "hedges": 2,
+          "ref": "2026Q3:S9",
+          "section": "qa"
+        },
+        {
+          "text": "This is the payoff from years of seed planting, years of investing in technology, capacity, service, and all capabilities because we believe this opportunity was going to be big.",
+          "hedges": 1,
+          "ref": "2026Q3:S3",
+          "section": "prepared"
+        }
+      ],
+      "quarter": "2026Q3",
+      "graded": true
+    }
+  ],
+  "dropped_topics": [],
+  "commitments": [
+    {
+      "record_id": "VRT-2026Q1-C1",
+      "project": "Investor Day Greenville SC",
+      "category": "other",
+      "statement": "Hold 2026 investor conference with updated multiyear outlook on May 19-20 in Greenville, South Carolina.",
+      "first_quarter": "2026Q1",
+      "last_mentioned": "2026Q1",
+      "status": "went-silent",
+      "target_quarter": "2026Q2",
+      "target_period": "May 2026",
+      "silent_since": "2026Q2",
+      "overdue": true,
+      "review": null,
+      "history": [
+        {
+          "quarter": "2026Q1",
+          "commitment_id": "C1",
+          "progress": "new",
+          "statement": "Hold 2026 investor conference with updated multiyear outlook on May 19-20 in Greenville, South Carolina.",
+          "quote": "our 2026 investor conference that will be held on the 19th and 20th of May in Greenville, South Carolina",
+          "ref": "2026Q1:S6",
+          "target_quarter": "2026Q2",
+          "target_period": "May 2026",
+          "verified": true,
+          "match_confidence": null,
+          "user_link": false,
+          "status": "new"
+        }
+      ],
+      "silent_calls": 2
+    },
+    {
+      "record_id": "VRT-2026Q1-C4",
+      "project": "EMEA return to growth",
+      "category": "financial_target",
+      "statement": "EMEA expected to return to organic sales growth in the second half of 2026",
+      "first_quarter": "2026Q1",
+      "last_mentioned": "2026Q2",
+      "status": "went-silent",
+      "target_quarter": "2026Q4",
+      "target_period": "H2 2026",
+      "silent_since": "2026Q3",
+      "overdue": false,
+      "review": null,
+      "history": [
+        {
+          "quarter": "2026Q1",
+          "commitment_id": "C4",
+          "progress": "on_track",
+          "statement": "EMEA expected to return to year-over-year sales growth in the second half of 2026, embedded in guidance.",
+          "quote": "We feel good about EMEA returning to year-over-year sales growth in the second half, which you see embedded in our guidance.",
+          "ref": "2026Q1:S4",
+          "target_quarter": "2026Q4",
+          "target_period": "second half of 2026",
+          "verified": true,
+          "match_confidence": null,
+          "user_link": false,
+          "status": "new"
+        },
+        {
+          "quarter": "2026Q2",
+          "commitment_id": "C1",
+          "progress": "on_track",
+          "statement": "EMEA expected to return to organic sales growth in the second half of 2026",
+          "quote": "We continue to see a strengthening market which supports our position for the region to return to organic sales growth in the second half of 2026.",
+          "ref": "2026Q2:S5",
+          "target_quarter": "2026Q4",
+          "target_period": "H2 2026",
+          "verified": true,
+          "match_confidence": 0.95,
+          "user_link": false,
+          "status": "reiterated"
+        }
+      ],
+      "silent_calls": 1
+    },
+    {
+      "record_id": "VRT-2026Q1-C5",
+      "project": "2026 orders growth",
+      "category": "financial_target",
+      "statement": "Orders expected to be up year-over-year in 2026.",
+      "first_quarter": "2026Q1",
+      "last_mentioned": "2026Q1",
+      "status": "went-silent",
+      "target_quarter": "2026Q4",
+      "target_period": "FY2026",
+      "silent_since": "2026Q2",
+      "overdue": false,
+      "review": null,
+      "history": [
+        {
+          "quarter": "2026Q1",
+          "commitment_id": "C5",
+          "progress": "on_track",
+          "statement": "Orders expected to be up year-over-year in 2026.",
+          "quote": "We anticipate orders to be up year-over-year, which reflects the sustained demand environment we are seeing across our markets.",
+          "ref": "2026Q1:S4",
+          "target_quarter": "2026Q4",
+          "target_period": "FY2026",
+          "verified": true,
+          "match_confidence": null,
+          "user_link": false,
+          "status": "new"
+        }
+      ],
+      "silent_calls": 2
+    },
+    {
+      "record_id": "VRT-2026Q1-C6",
+      "project": "Positive price-to-cost 2026",
+      "category": "financial_target",
+      "statement": "Expect positive price-to-cost in 2026 including tariffs and countermeasures.",
+      "first_quarter": "2026Q1",
+      "last_mentioned": "2026Q1",
+      "status": "went-silent",
+      "target_quarter": "2026Q4",
+      "target_period": "FY2026",
+      "silent_since": "2026Q2",
+      "overdue": false,
+      "review": null,
+      "history": [
+        {
+          "quarter": "2026Q1",
+          "commitment_id": "C6",
+          "progress": "on_track",
+          "statement": "Expect positive price-to-cost in 2026 including tariffs and countermeasures.",
+          "quote": "We expect positive price-to-cost in '26, including the impact of tariffs and tariff countermeasures.",
+          "ref": "2026Q1:S4",
+          "target_quarter": "2026Q4",
+          "target_period": "FY2026",
+          "verified": true,
+          "match_confidence": null,
+          "user_link": false,
+          "status": "new"
+        }
+      ],
+      "silent_calls": 2
+    },
+    {
+      "record_id": "VRT-2026Q1-C8",
+      "project": "Capacity expansion ramp",
+      "category": "capacity",
+      "statement": "Much of the added capacity starts to contribute in the second half of 2026.",
+      "first_quarter": "2026Q1",
+      "last_mentioned": "2026Q1",
+      "status": "went-silent",
+      "target_quarter": "2026Q4",
+      "target_period": "second half of 2026",
+      "silent_since": "2026Q2",
+      "overdue": false,
+      "review": null,
+      "history": [
+        {
+          "quarter": "2026Q1",
+          "commitment_id": "C8",
+          "progress": "on_track",
+          "statement": "Much of the added capacity starts to contribute in the second half of 2026.",
+          "quote": "a lot of that capacity starts to hit us in the second half",
+          "ref": "2026Q1:S14",
+          "target_quarter": "2026Q4",
+          "target_period": "second half of 2026",
+          "verified": true,
+          "match_confidence": null,
+          "user_link": false,
+          "status": "new"
+        }
+      ],
+      "silent_calls": 2
+    },
+    {
+      "record_id": "VRT-2026Q2-C2",
+      "project": "Q2 revenue timing delay recovery",
+      "category": "timeline",
+      "statement": "Americas revenue timing delay from Q2 expected to resolve in the second half of 2026",
+      "first_quarter": "2026Q2",
+      "last_mentioned": "2026Q2",
+      "status": "went-silent",
+      "target_quarter": "2026Q4",
+      "target_period": "H2 2026",
+      "silent_since": "2026Q3",
+      "overdue": false,
+      "review": null,
+      "history": [
+        {
+          "quarter": "2026Q2",
+          "commitment_id": "C2",
+          "progress": "new",
+          "statement": "Americas revenue timing delay from Q2 expected to resolve in the second half of 2026",
+          "quote": "we expect the associated timing delay to resolve in the second half of 2026",
+          "ref": "2026Q2:S5",
+          "target_quarter": "2026Q4",
+          "target_period": "H2 2026",
+          "verified": true,
+          "match_confidence": null,
+          "user_link": false,
+          "status": "new"
+        }
+      ],
+      "silent_calls": 1
+    },
+    {
+      "record_id": "VRT-2026Q2-C4",
+      "project": "800V DC data-hall architecture (MV DC UPS, solid-state transformers)",
+      "category": "launch",
+      "statement": "Customer validation planned 2027 supporting 2028 deployment",
+      "first_quarter": "2026Q2",
+      "last_mentioned": "2026Q2",
+      "status": "went-silent",
+      "target_quarter": "2028Q4",
+      "target_period": "2028",
+      "silent_since": "2026Q3",
+      "overdue": false,
+      "review": null,
+      "history": [
+        {
+          "quarter": "2026Q2",
+          "commitment_id": "C4",
+          "progress": "on_track",
+          "statement": "Customer validation planned 2027 supporting 2028 deployment",
+          "quote": "We are active in the development with planned 2027 customer validation supporting 2028 deployment.",
+          "ref": "2026Q2:S4",
+          "target_quarter": "2028Q4",
+          "target_period": "2028",
+          "verified": true,
+          "match_confidence": null,
+          "user_link": false,
+          "status": "new"
+        }
+      ],
+      "silent_calls": 1
+    },
+    {
+      "record_id": "VRT-2026Q2-C7",
+      "project": "2026 capex step-up",
+      "category": "capacity",
+      "statement": "Capex at high end of range, approximately 4% of 2026 sales, to expand capacity going into 2027",
+      "first_quarter": "2026Q2",
+      "last_mentioned": "2026Q2",
+      "status": "went-silent",
+      "target_quarter": null,
+      "target_period": "FY2026",
+      "silent_since": "2026Q3",
+      "overdue": false,
+      "review": null,
+      "history": [
+        {
+          "quarter": "2026Q2",
+          "commitment_id": "C7",
+          "progress": "new",
+          "statement": "Capex at high end of range, approximately 4% of 2026 sales, to expand capacity going into 2027",
+          "quote": "we now expect to be at the high end of our range, approximately 4% of 2026 sales",
+          "ref": "2026Q2:S4",
+          "target_quarter": null,
+          "target_period": "FY2026",
+          "verified": true,
+          "match_confidence": 0.5,
+          "user_link": false,
+          "status": "new"
+        }
+      ],
+      "silent_calls": 1
+    },
+    {
+      "record_id": "VRT-2026Q3-C1",
+      "project": "Chiller production capacity doubling",
+      "category": "capacity",
+      "statement": "Double chiller production capacity by year end.",
+      "first_quarter": "2026Q3",
+      "last_mentioned": "2026Q3",
+      "status": "new",
+      "target_quarter": "2026Q4",
+      "target_period": "year end 2026",
+      "silent_since": null,
+      "overdue": false,
+      "review": null,
+      "history": [
+        {
+          "quarter": "2026Q3",
+          "commitment_id": "C1",
+          "progress": "on_track",
+          "statement": "Double chiller production capacity by year end.",
+          "quote": "We are also on track to double chiller production capacity by year end.",
+          "ref": "2026Q3:S4",
+          "target_quarter": "2026Q4",
+          "target_period": "year end 2026",
+          "verified": true,
+          "match_confidence": 0.45,
+          "user_link": false,
+          "status": "new"
+        }
+      ],
+      "silent_calls": 0
+    },
+    {
+      "record_id": "VRT-2026Q3-C6",
+      "project": "2027 above-market organic growth",
+      "category": "financial_target",
+      "statement": "Expect continued significant above-market organic sales growth and margin expansion in 2027.",
+      "first_quarter": "2026Q3",
+      "last_mentioned": "2026Q3",
+      "status": "new",
+      "target_quarter": null,
+      "target_period": "FY2027",
+      "silent_since": null,
+      "overdue": false,
+      "review": null,
+      "history": [
+        {
+          "quarter": "2026Q3",
+          "commitment_id": "C6",
+          "progress": "new",
+          "statement": "Expect continued significant above-market organic sales growth and margin expansion in 2027.",
+          "quote": "We expect continued significant above-market organic sales growth in 2027.",
+          "ref": "2026Q3:S6",
+          "target_quarter": null,
+          "target_period": "FY2027",
+          "verified": true,
+          "match_confidence": null,
+          "user_link": false,
+          "status": "new"
+        }
+      ],
+      "silent_calls": 0
+    },
+    {
+      "record_id": "VRT-2026Q3-C8",
+      "project": "EMEA capacity expansion (Slovakia, Ireland)",
+      "category": "capacity",
+      "statement": "Expanding Slovakia campus for power, thermal and infrastructure solutions and scaling up power facilities in Ireland.",
+      "first_quarter": "2026Q3",
+      "last_mentioned": "2026Q3",
+      "status": "new",
+      "target_quarter": null,
+      "target_period": null,
+      "silent_since": null,
+      "overdue": false,
+      "review": null,
+      "history": [
+        {
+          "quarter": "2026Q3",
+          "commitment_id": "C8",
+          "progress": "on_track",
+          "statement": "Expanding Slovakia campus for power, thermal and infrastructure solutions and scaling up power facilities in Ireland.",
+          "quote": "In EMEA, we are expanding our Slovakia campus for power and thermal management and infrastructure solutions, and scaling up our power facilities in Ireland.",
+          "ref": "2026Q3:S4",
+          "target_quarter": null,
+          "target_period": null,
+          "verified": true,
+          "match_confidence": null,
+          "user_link": false,
+          "status": "new"
+        }
+      ],
+      "silent_calls": 0
+    },
+    {
+      "record_id": "VRT-2026Q1-C3",
+      "project": "800-volt DC product launches",
+      "category": "launch",
+      "statement": "800-volt DC starts generating revenue during 2027 (customer-validation phase), with market deployment of full native 800-volt DC in 2028.",
+      "first_quarter": "2026Q1",
+      "last_mentioned": "2026Q3",
+      "status": "reiterated",
+      "target_quarter": "2027Q4",
+      "target_period": "2027-2028",
+      "silent_since": null,
+      "overdue": false,
+      "review": null,
+      "history": [
+        {
+          "quarter": "2026Q1",
+          "commitment_id": "C3",
+          "progress": "on_track",
+          "statement": "800-volt DC programs on time with launches in the second half of 2026; shipping/ramp more a 2027 event.",
+          "quote": "We are on time with our programs. We previously discussed launches in the second half of this year",
+          "ref": "2026Q1:S38",
+          "target_quarter": "2026Q4",
+          "target_period": "second half of 2026",
+          "verified": true,
+          "match_confidence": null,
+          "user_link": false,
+          "status": "new"
+        },
+        {
+          "quarter": "2026Q2",
+          "commitment_id": "C3",
+          "progress": "on_track",
+          "statement": "Under customer validation in 2026 with deployment planned in 2027",
+          "quote": "This is under customer validation in 2026 with deployment planned in 2027.",
+          "ref": "2026Q2:S4",
+          "target_quarter": "2027Q4",
+          "target_period": "2027",
+          "verified": true,
+          "match_confidence": 0.7,
+          "user_link": false,
+          "status": "delayed"
+        },
+        {
+          "quarter": "2026Q3",
+          "commitment_id": "C5",
+          "progress": "on_track",
+          "statement": "800-volt DC starts generating revenue during 2027 (customer-validation phase), with market deployment of full native 800-volt DC in 2028.",
+          "quote": "it starts to generate revenue during 2027, with 2027 being the customer-validation phase of full native 800-volt DC, and then deployment into the market in 2028.",
+          "ref": "2026Q3:S29",
+          "target_quarter": "2027Q4",
+          "target_period": "2027-2028",
+          "verified": true,
+          "match_confidence": 0.88,
+          "user_link": false,
+          "status": "reiterated"
+        }
+      ],
+      "silent_calls": 0
+    },
+    {
+      "record_id": "VRT-2026Q1-C7",
+      "project": "Full-year incremental margins",
+      "category": "financial_target",
+      "statement": "Incremental margins framework of 30% to 35%, lower in ramp mode and higher in steady state.",
+      "first_quarter": "2026Q1",
+      "last_mentioned": "2026Q3",
+      "status": "reiterated",
+      "target_quarter": "2026Q4",
+      "target_period": "long-term",
+      "silent_since": null,
+      "overdue": false,
+      "review": null,
+      "history": [
+        {
+          "quarter": "2026Q1",
+          "commitment_id": "C7",
+          "progress": "on_track",
+          "statement": "Overall incremental margins guided in the 30% to 35% range for the year.",
+          "quote": "we're still guiding to that 30% to 35% range for the overall incremental margins.",
+          "ref": "2026Q1:S30",
+          "target_quarter": "2026Q4",
+          "target_period": "FY2026",
+          "verified": true,
+          "match_confidence": null,
+          "user_link": false,
+          "status": "new"
+        },
+        {
+          "quarter": "2026Q3",
+          "commitment_id": "C7",
+          "progress": "on_track",
+          "statement": "Incremental margins framework of 30% to 35%, lower in ramp mode and higher in steady state.",
+          "quote": "I think the 30% to 35% that we put out there is the right way to think about it",
+          "ref": "2026Q3:S18",
+          "target_quarter": null,
+          "target_period": "long-term",
+          "verified": true,
+          "match_confidence": 0.85,
+          "user_link": false,
+          "status": "reiterated"
+        }
+      ],
+      "silent_calls": 0
+    },
+    {
+      "record_id": "VRT-2026Q1-C2",
+      "project": "Thermal Key acquisition",
+      "category": "m_and_a",
+      "statement": "Thermo King acquisition closed, strengthening heat-rejection capabilities",
+      "first_quarter": "2026Q1",
+      "last_mentioned": "2026Q2",
+      "status": "delivered",
+      "target_quarter": "2026Q3",
+      "target_period": "in a few months",
+      "silent_since": null,
+      "overdue": false,
+      "review": null,
+      "history": [
+        {
+          "quarter": "2026Q1",
+          "commitment_id": "C2",
+          "progress": "new",
+          "statement": "Thermal Key acquisition, expanding thermal portfolio with dry coolers, anticipated to close in a few months.",
+          "quote": "Thermal Key, which is anticipated to close in a few months, will expand our thermal management portfolio",
+          "ref": "2026Q1:S6",
+          "target_quarter": "2026Q3",
+          "target_period": "in a few months",
+          "verified": true,
+          "match_confidence": null,
+          "user_link": false,
+          "status": "new"
+        },
+        {
+          "quarter": "2026Q2",
+          "commitment_id": "C5",
+          "progress": "delivered",
+          "statement": "Thermo King acquisition closed, strengthening heat-rejection capabilities",
+          "quote": "we closed the Thermo King acquisition, strengthening our heat-rejection capabilities",
+          "ref": "2026Q2:S6",
+          "target_quarter": null,
+          "target_period": null,
+          "verified": true,
+          "match_confidence": null,
+          "user_link": true,
+          "status": "delivered"
+        }
+      ],
+      "silent_calls": 0
+    },
+    {
+      "record_id": "VRT-2026Q2-C6",
+      "project": "Thermal-Lube acquisition",
+      "category": "m_and_a",
+      "statement": "Thermal-Lube acquisition closed in April, adding server-side liquid cooling and cold plate expertise",
+      "first_quarter": "2026Q2",
+      "last_mentioned": "2026Q2",
+      "status": "delivered",
+      "target_quarter": "2026Q2",
+      "target_period": "April 2026",
+      "silent_since": null,
+      "overdue": false,
+      "review": null,
+      "history": [
+        {
+          "quarter": "2026Q2",
+          "commitment_id": "C6",
+          "progress": "delivered",
+          "statement": "Thermal-Lube acquisition closed in April, adding server-side liquid cooling and cold plate expertise",
+          "quote": "We closed the acquisition of Thermal-Lube in April",
+          "ref": "2026Q2:S6",
+          "target_quarter": "2026Q2",
+          "target_period": "April 2026",
+          "verified": true,
+          "match_confidence": null,
+          "user_link": false,
+          "status": "delivered"
+        }
+      ],
+      "silent_calls": 0
+    },
+    {
+      "record_id": "VRT-2026Q3-C2",
+      "project": "Johor, Malaysia factory",
+      "category": "capacity",
+      "statement": "New Johor, Malaysia factory is now operational, serving Southeast Asia and Australia.",
+      "first_quarter": "2026Q3",
+      "last_mentioned": "2026Q3",
+      "status": "delivered",
+      "target_quarter": null,
+      "target_period": null,
+      "silent_since": null,
+      "overdue": false,
+      "review": null,
+      "history": [
+        {
+          "quarter": "2026Q3",
+          "commitment_id": "C2",
+          "progress": "delivered",
+          "statement": "New Johor, Malaysia factory is now operational, serving Southeast Asia and Australia.",
+          "quote": "In Asia Pacific, our new Johor, Malaysia factory is now operational",
+          "ref": "2026Q3:S4",
+          "target_quarter": null,
+          "target_period": null,
+          "verified": true,
+          "match_confidence": null,
+          "user_link": false,
+          "status": "delivered"
+        }
+      ],
+      "silent_calls": 0
+    },
+    {
+      "record_id": "VRT-2026Q3-C3",
+      "project": "Utility Innovation Group acquisition",
+      "category": "m_and_a",
+      "statement": "Closed acquisition of Utility Innovation Group, adding microgrid solutions and behind-the-meter power design.",
+      "first_quarter": "2026Q3",
+      "last_mentioned": "2026Q3",
+      "status": "delivered",
+      "target_quarter": null,
+      "target_period": null,
+      "silent_since": null,
+      "overdue": false,
+      "review": null,
+      "history": [
+        {
+          "quarter": "2026Q3",
+          "commitment_id": "C3",
+          "progress": "delivered",
+          "statement": "Closed acquisition of Utility Innovation Group, adding microgrid solutions and behind-the-meter power design.",
+          "quote": "We closed the acquisition of Utility Innovation Group, adding microgrid solutions, advanced power controls, and behind-the-meter power design capabilities.",
+          "ref": "2026Q3:S6",
+          "target_quarter": null,
+          "target_period": null,
+          "verified": true,
+          "match_confidence": null,
+          "user_link": false,
+          "status": "delivered"
+        }
+      ],
+      "silent_calls": 0
+    },
+    {
+      "record_id": "VRT-2026Q3-C4",
+      "project": "King Environmental Services acquisition",
+      "category": "m_and_a",
+      "statement": "Closed acquisition of King Environmental Services, expanding fluid management and load-testing services in Europe.",
+      "first_quarter": "2026Q3",
+      "last_mentioned": "2026Q3",
+      "status": "delivered",
+      "target_quarter": null,
+      "target_period": null,
+      "silent_since": null,
+      "overdue": false,
+      "review": null,
+      "history": [
+        {
+          "quarter": "2026Q3",
+          "commitment_id": "C4",
+          "progress": "delivered",
+          "statement": "Closed acquisition of King Environmental Services, expanding fluid management and load-testing services in Europe.",
+          "quote": "We also closed the acquisition of King Environmental Services, expanding our fluid management and load-testing services in Europe.",
+          "ref": "2026Q3:S6",
+          "target_quarter": null,
+          "target_period": null,
+          "verified": true,
+          "match_confidence": null,
+          "user_link": false,
+          "status": "delivered"
+        }
+      ],
+      "silent_calls": 0
+    }
+  ],
+  "pending_reviews": 0,
+  "evidence": {
+    "2026Q1:S1": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Operator",
+      "location": "prepared remarks · S1",
+      "url": null
+    },
+    "2026Q1:S2": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Lynne Maxeiner",
+      "location": "prepared remarks · S2",
+      "url": null
+    },
+    "2026Q1:S3": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Dave Cote",
+      "location": "prepared remarks · S3",
+      "url": null
+    },
+    "2026Q1:S4": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Giordano Albertazzi",
+      "location": "prepared remarks · S4",
+      "url": null
+    },
+    "2026Q1:S5": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Craig Chamberlain",
+      "location": "prepared remarks · S5",
+      "url": null
+    },
+    "2026Q1:S6": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Giordano Albertazzi",
+      "location": "prepared remarks · S6",
+      "url": null
+    },
+    "2026Q1:S7": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Operator",
+      "location": "Q&A · S7",
+      "url": null
+    },
+    "2026Q1:S8": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Scott Davis",
+      "location": "Q&A · S8",
+      "url": null
+    },
+    "2026Q1:S9": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Giordano Albertazzi",
+      "location": "Q&A · S9",
+      "url": null
+    },
+    "2026Q1:S10": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Scott Davis",
+      "location": "Q&A · S10",
+      "url": null
+    },
+    "2026Q1:S11": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Giordano Albertazzi",
+      "location": "Q&A · S11",
+      "url": null
+    },
+    "2026Q1:S12": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Operator",
+      "location": "Q&A · S12",
+      "url": null
+    },
+    "2026Q1:S13": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Amit Daryanani",
+      "location": "Q&A · S13",
+      "url": null
+    },
+    "2026Q1:S14": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Giordano Albertazzi",
+      "location": "Q&A · S14",
+      "url": null
+    },
+    "2026Q1:S15": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Craig Chamberlain",
+      "location": "Q&A · S15",
+      "url": null
+    },
+    "2026Q1:S16": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Operator",
+      "location": "Q&A · S16",
+      "url": null
+    },
+    "2026Q1:S17": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Jeff Sprague",
+      "location": "Q&A · S17",
+      "url": null
+    },
+    "2026Q1:S18": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Giordano Albertazzi",
+      "location": "Q&A · S18",
+      "url": null
+    },
+    "2026Q1:S19": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Craig Chamberlain",
+      "location": "Q&A · S19",
+      "url": null
+    },
+    "2026Q1:S20": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Jeff Sprague",
+      "location": "Q&A · S20",
+      "url": null
+    },
+    "2026Q1:S21": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Craig Chamberlain",
+      "location": "Q&A · S21",
+      "url": null
+    },
+    "2026Q1:S22": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Operator",
+      "location": "Q&A · S22",
+      "url": null
+    },
+    "2026Q1:S23": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Andrew Obin",
+      "location": "Q&A · S23",
+      "url": null
+    },
+    "2026Q1:S24": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Giordano Albertazzi",
+      "location": "Q&A · S24",
+      "url": null
+    },
+    "2026Q1:S25": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Operator",
+      "location": "Q&A · S25",
+      "url": null
+    },
+    "2026Q1:S26": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Nicole DeBlase",
+      "location": "Q&A · S26",
+      "url": null
+    },
+    "2026Q1:S27": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Giordano Albertazzi",
+      "location": "Q&A · S27",
+      "url": null
+    },
+    "2026Q1:S28": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Operator",
+      "location": "Q&A · S28",
+      "url": null
+    },
+    "2026Q1:S29": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Patrick Baumann",
+      "location": "Q&A · S29",
+      "url": null
+    },
+    "2026Q1:S30": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Craig Chamberlain",
+      "location": "Q&A · S30",
+      "url": null
+    },
+    "2026Q1:S31": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Patrick Baumann",
+      "location": "Q&A · S31",
+      "url": null
+    },
+    "2026Q1:S32": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Craig Chamberlain",
+      "location": "Q&A · S32",
+      "url": null
+    },
+    "2026Q1:S33": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Operator",
+      "location": "Q&A · S33",
+      "url": null
+    },
+    "2026Q1:S34": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Andrew Kaplowitz",
+      "location": "Q&A · S34",
+      "url": null
+    },
+    "2026Q1:S35": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Giordano Albertazzi",
+      "location": "Q&A · S35",
+      "url": null
+    },
+    "2026Q1:S36": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Operator",
+      "location": "Q&A · S36",
+      "url": null
+    },
+    "2026Q1:S37": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Chris Snyder",
+      "location": "Q&A · S37",
+      "url": null
+    },
+    "2026Q1:S38": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Giordano Albertazzi",
+      "location": "Q&A · S38",
+      "url": null
+    },
+    "2026Q1:S39": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Operator",
+      "location": "Q&A · S39",
+      "url": null
+    },
+    "2026Q1:S40": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Amit Mehrotra",
+      "location": "Q&A · S40",
+      "url": null
+    },
+    "2026Q1:S41": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Giordano Albertazzi",
+      "location": "Q&A · S41",
+      "url": null
+    },
+    "2026Q1:S42": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Amit Mehrotra",
+      "location": "Q&A · S42",
+      "url": null
+    },
+    "2026Q1:S43": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Giordano Albertazzi",
+      "location": "Q&A · S43",
+      "url": null
+    },
+    "2026Q1:S44": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Amit Mehrotra",
+      "location": "Q&A · S44",
+      "url": null
+    },
+    "2026Q1:S45": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Giordano Albertazzi",
+      "location": "Q&A · S45",
+      "url": null
+    },
+    "2026Q1:S46": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Operator",
+      "location": "Q&A · S46",
+      "url": null
+    },
+    "2026Q1:S47": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Julian Mitchell",
+      "location": "Q&A · S47",
+      "url": null
+    },
+    "2026Q1:S48": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Craig Chamberlain",
+      "location": "Q&A · S48",
+      "url": null
+    },
+    "2026Q1:S49": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Giordano Albertazzi",
+      "location": "Q&A · S49",
+      "url": null
+    },
+    "2026Q1:S50": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Operator",
+      "location": "Q&A · S50",
+      "url": null
+    },
+    "2026Q1:S51": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Deane Dray",
+      "location": "Q&A · S51",
+      "url": null
+    },
+    "2026Q1:S52": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Giordano Albertazzi",
+      "location": "Q&A · S52",
+      "url": null
+    },
+    "2026Q1:S53": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Deane Dray",
+      "location": "Q&A · S53",
+      "url": null
+    },
+    "2026Q1:S54": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Giordano Albertazzi",
+      "location": "Q&A · S54",
+      "url": null
+    },
+    "2026Q1:S55": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Deane Dray",
+      "location": "Q&A · S55",
+      "url": null
+    },
+    "2026Q1:S56": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Giordano Albertazzi",
+      "location": "Q&A · S56",
+      "url": null
+    },
+    "2026Q1:S57": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Operator",
+      "location": "Q&A · S57",
+      "url": null
+    },
+    "2026Q1:S58": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Nigel Coe",
+      "location": "Q&A · S58",
+      "url": null
+    },
+    "2026Q1:S59": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Craig Chamberlain",
+      "location": "Q&A · S59",
+      "url": null
+    },
+    "2026Q1:S60": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Operator",
+      "location": "Q&A · S60",
+      "url": null
+    },
+    "2026Q1:S61": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Mark Delaney",
+      "location": "Q&A · S61",
+      "url": null
+    },
+    "2026Q1:S62": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Craig Chamberlain",
+      "location": "Q&A · S62",
+      "url": null
+    },
+    "2026Q1:S63": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Operator",
+      "location": "Q&A · S63",
+      "url": null
+    },
+    "2026Q1:S64": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Noah Kaye",
+      "location": "Q&A · S64",
+      "url": null
+    },
+    "2026Q1:S65": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Giordano Albertazzi",
+      "location": "Q&A · S65",
+      "url": null
+    },
+    "2026Q1:S66": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Operator",
+      "location": "Q&A · S66",
+      "url": null
+    },
+    "2026Q1:S67": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Andrew Buscaglia",
+      "location": "Q&A · S67",
+      "url": null
+    },
+    "2026Q1:S68": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Craig Chamberlain",
+      "location": "Q&A · S68",
+      "url": null
+    },
+    "2026Q1:S69": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Giordano Albertazzi",
+      "location": "Q&A · S69",
+      "url": null
+    },
+    "2026Q1:S70": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Operator",
+      "location": "Q&A · S70",
+      "url": null
+    },
+    "2026Q1:S71": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Giordano Albertazzi",
+      "location": "Q&A · S71",
+      "url": null
+    },
+    "2026Q1:S72": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q1",
+      "title": "VRT 2026Q1 call — Operator",
+      "location": "Q&A · S72",
+      "url": null
+    },
+    "2026Q2:S1": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Operator",
+      "location": "prepared remarks · S1",
+      "url": null
+    },
+    "2026Q2:S2": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Lynne Maxeiner",
+      "location": "prepared remarks · S2",
+      "url": null
+    },
+    "2026Q2:S3": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — David Cote",
+      "location": "prepared remarks · S3",
+      "url": null
+    },
+    "2026Q2:S4": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Giordano Albertazzi",
+      "location": "prepared remarks · S4",
+      "url": null
+    },
+    "2026Q2:S5": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Craig Chamberlin",
+      "location": "prepared remarks · S5",
+      "url": null
+    },
+    "2026Q2:S6": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Giordano Albertazzi",
+      "location": "prepared remarks · S6",
+      "url": null
+    },
+    "2026Q2:S7": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Operator",
+      "location": "Q&A · S7",
+      "url": null
+    },
+    "2026Q2:S8": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Scott Davis",
+      "location": "Q&A · S8",
+      "url": null
+    },
+    "2026Q2:S9": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Giordano Albertazzi",
+      "location": "Q&A · S9",
+      "url": null
+    },
+    "2026Q2:S10": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Scott Davis",
+      "location": "Q&A · S10",
+      "url": null
+    },
+    "2026Q2:S11": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Craig Chamberlin",
+      "location": "Q&A · S11",
+      "url": null
+    },
+    "2026Q2:S12": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Scott Davis",
+      "location": "Q&A · S12",
+      "url": null
+    },
+    "2026Q2:S13": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Operator",
+      "location": "Q&A · S13",
+      "url": null
+    },
+    "2026Q2:S14": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Jeffrey Sprague",
+      "location": "Q&A · S14",
+      "url": null
+    },
+    "2026Q2:S15": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Giordano Albertazzi",
+      "location": "Q&A · S15",
+      "url": null
+    },
+    "2026Q2:S16": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Craig Chamberlin",
+      "location": "Q&A · S16",
+      "url": null
+    },
+    "2026Q2:S17": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Jeffrey Sprague",
+      "location": "Q&A · S17",
+      "url": null
+    },
+    "2026Q2:S18": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Giordano Albertazzi",
+      "location": "Q&A · S18",
+      "url": null
+    },
+    "2026Q2:S19": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Operator",
+      "location": "Q&A · S19",
+      "url": null
+    },
+    "2026Q2:S20": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Amit Daryanani",
+      "location": "Q&A · S20",
+      "url": null
+    },
+    "2026Q2:S21": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Giordano Albertazzi",
+      "location": "Q&A · S21",
+      "url": null
+    },
+    "2026Q2:S22": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Craig Chamberlin",
+      "location": "Q&A · S22",
+      "url": null
+    },
+    "2026Q2:S23": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Operator",
+      "location": "Q&A · S23",
+      "url": null
+    },
+    "2026Q2:S24": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Deane Dray",
+      "location": "Q&A · S24",
+      "url": null
+    },
+    "2026Q2:S25": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Craig Chamberlin",
+      "location": "Q&A · S25",
+      "url": null
+    },
+    "2026Q2:S26": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Deane Dray",
+      "location": "Q&A · S26",
+      "url": null
+    },
+    "2026Q2:S27": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Operator",
+      "location": "Q&A · S27",
+      "url": null
+    },
+    "2026Q2:S28": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Nigel Coe",
+      "location": "Q&A · S28",
+      "url": null
+    },
+    "2026Q2:S29": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Craig Chamberlin",
+      "location": "Q&A · S29",
+      "url": null
+    },
+    "2026Q2:S30": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Operator",
+      "location": "Q&A · S30",
+      "url": null
+    },
+    "2026Q2:S31": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Andrew Kaplowitz",
+      "location": "Q&A · S31",
+      "url": null
+    },
+    "2026Q2:S32": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Giordano Albertazzi",
+      "location": "Q&A · S32",
+      "url": null
+    },
+    "2026Q2:S33": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Operator",
+      "location": "Q&A · S33",
+      "url": null
+    },
+    "2026Q2:S34": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Andrew Obin",
+      "location": "Q&A · S34",
+      "url": null
+    },
+    "2026Q2:S35": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Craig Chamberlin",
+      "location": "Q&A · S35",
+      "url": null
+    },
+    "2026Q2:S36": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Operator",
+      "location": "Q&A · S36",
+      "url": null
+    },
+    "2026Q2:S37": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Christopher Snyder",
+      "location": "Q&A · S37",
+      "url": null
+    },
+    "2026Q2:S38": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Giordano Albertazzi",
+      "location": "Q&A · S38",
+      "url": null
+    },
+    "2026Q2:S39": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Craig Chamberlin",
+      "location": "Q&A · S39",
+      "url": null
+    },
+    "2026Q2:S40": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Operator",
+      "location": "Q&A · S40",
+      "url": null
+    },
+    "2026Q2:S41": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Nicole DeBlase",
+      "location": "Q&A · S41",
+      "url": null
+    },
+    "2026Q2:S42": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Giordano Albertazzi",
+      "location": "Q&A · S42",
+      "url": null
+    },
+    "2026Q2:S43": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Operator",
+      "location": "Q&A · S43",
+      "url": null
+    },
+    "2026Q2:S44": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Amit Mehrotra",
+      "location": "Q&A · S44",
+      "url": null
+    },
+    "2026Q2:S45": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Giordano Albertazzi",
+      "location": "Q&A · S45",
+      "url": null
+    },
+    "2026Q2:S46": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Amit Mehrotra",
+      "location": "Q&A · S46",
+      "url": null
+    },
+    "2026Q2:S47": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Giordano Albertazzi",
+      "location": "Q&A · S47",
+      "url": null
+    },
+    "2026Q2:S48": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Operator",
+      "location": "Q&A · S48",
+      "url": null
+    },
+    "2026Q2:S49": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Mark Delaney",
+      "location": "Q&A · S49",
+      "url": null
+    },
+    "2026Q2:S50": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Craig Chamberlin",
+      "location": "Q&A · S50",
+      "url": null
+    },
+    "2026Q2:S51": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Operator",
+      "location": "Q&A · S51",
+      "url": null
+    },
+    "2026Q2:S52": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Noah Kaye",
+      "location": "Q&A · S52",
+      "url": null
+    },
+    "2026Q2:S53": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Giordano Albertazzi",
+      "location": "Q&A · S53",
+      "url": null
+    },
+    "2026Q2:S54": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Operator",
+      "location": "Q&A · S54",
+      "url": null
+    },
+    "2026Q2:S55": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Anand Baruah",
+      "location": "Q&A · S55",
+      "url": null
+    },
+    "2026Q2:S56": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Giordano Albertazzi",
+      "location": "Q&A · S56",
+      "url": null
+    },
+    "2026Q2:S57": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Operator",
+      "location": "Q&A · S57",
+      "url": null
+    },
+    "2026Q2:S58": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Luke Junk",
+      "location": "Q&A · S58",
+      "url": null
+    },
+    "2026Q2:S59": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Giordano Albertazzi",
+      "location": "Q&A · S59",
+      "url": null
+    },
+    "2026Q2:S60": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Craig Chamberlin",
+      "location": "Q&A · S60",
+      "url": null
+    },
+    "2026Q2:S61": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Operator",
+      "location": "Q&A · S61",
+      "url": null
+    },
+    "2026Q2:S62": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Giordano Albertazzi",
+      "location": "Q&A · S62",
+      "url": null
+    },
+    "2026Q2:S63": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q2",
+      "title": "VRT 2026Q2 call — Operator",
+      "location": "Q&A · S63",
+      "url": null
+    },
+    "2026Q3:S1": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Operator",
+      "location": "prepared remarks · S1",
+      "url": null
+    },
+    "2026Q3:S2": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Lynne Maxeiner",
+      "location": "prepared remarks · S2",
+      "url": null
+    },
+    "2026Q3:S3": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — David Cote",
+      "location": "prepared remarks · S3",
+      "url": null
+    },
+    "2026Q3:S4": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Giordano Albertazzi",
+      "location": "prepared remarks · S4",
+      "url": null
+    },
+    "2026Q3:S5": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Craig Chamberlin",
+      "location": "prepared remarks · S5",
+      "url": null
+    },
+    "2026Q3:S6": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Giordano Albertazzi",
+      "location": "prepared remarks · S6",
+      "url": null
+    },
+    "2026Q3:S7": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Operator",
+      "location": "Q&A · S7",
+      "url": null
+    },
+    "2026Q3:S8": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Amit Daryanani",
+      "location": "Q&A · S8",
+      "url": null
+    },
+    "2026Q3:S9": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Giordano Albertazzi",
+      "location": "Q&A · S9",
+      "url": null
+    },
+    "2026Q3:S10": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Operator",
+      "location": "Q&A · S10",
+      "url": null
+    },
+    "2026Q3:S11": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Scott Davis",
+      "location": "Q&A · S11",
+      "url": null
+    },
+    "2026Q3:S12": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Giordano Albertazzi",
+      "location": "Q&A · S12",
+      "url": null
+    },
+    "2026Q3:S13": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Operator",
+      "location": "Q&A · S13",
+      "url": null
+    },
+    "2026Q3:S14": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Charles Stephen Tusa",
+      "location": "Q&A · S14",
+      "url": null
+    },
+    "2026Q3:S15": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Craig Chamberlin",
+      "location": "Q&A · S15",
+      "url": null
+    },
+    "2026Q3:S16": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Operator",
+      "location": "Q&A · S16",
+      "url": null
+    },
+    "2026Q3:S17": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Joe O'Dea",
+      "location": "Q&A · S17",
+      "url": null
+    },
+    "2026Q3:S18": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Craig Chamberlin",
+      "location": "Q&A · S18",
+      "url": null
+    },
+    "2026Q3:S19": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Operator",
+      "location": "Q&A · S19",
+      "url": null
+    },
+    "2026Q3:S20": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Andrew Obin",
+      "location": "Q&A · S20",
+      "url": null
+    },
+    "2026Q3:S21": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Operator",
+      "location": "Q&A · S21",
+      "url": null
+    },
+    "2026Q3:S22": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Giordano Albertazzi",
+      "location": "Q&A · S22",
+      "url": null
+    },
+    "2026Q3:S23": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Operator",
+      "location": "Q&A · S23",
+      "url": null
+    },
+    "2026Q3:S24": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Andrew Kaplowitz",
+      "location": "Q&A · S24",
+      "url": null
+    },
+    "2026Q3:S25": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Giordano Albertazzi",
+      "location": "Q&A · S25",
+      "url": null
+    },
+    "2026Q3:S26": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Andrew Kaplowitz",
+      "location": "Q&A · S26",
+      "url": null
+    },
+    "2026Q3:S27": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Operator",
+      "location": "Q&A · S27",
+      "url": null
+    },
+    "2026Q3:S28": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Mark Delaney",
+      "location": "Q&A · S28",
+      "url": null
+    },
+    "2026Q3:S29": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Giordano Albertazzi",
+      "location": "Q&A · S29",
+      "url": null
+    },
+    "2026Q3:S30": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Operator",
+      "location": "Q&A · S30",
+      "url": null
+    },
+    "2026Q3:S31": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Amit Mehrotra",
+      "location": "Q&A · S31",
+      "url": null
+    },
+    "2026Q3:S32": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Craig Chamberlin",
+      "location": "Q&A · S32",
+      "url": null
+    },
+    "2026Q3:S33": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Giordano Albertazzi",
+      "location": "Q&A · S33",
+      "url": null
+    },
+    "2026Q3:S34": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Operator",
+      "location": "Q&A · S34",
+      "url": null
+    },
+    "2026Q3:S35": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Tobey Okwara",
+      "location": "Q&A · S35",
+      "url": null
+    },
+    "2026Q3:S36": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Craig Chamberlin",
+      "location": "Q&A · S36",
+      "url": null
+    },
+    "2026Q3:S37": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Giordano Albertazzi",
+      "location": "Q&A · S37",
+      "url": null
+    },
+    "2026Q3:S38": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Operator",
+      "location": "Q&A · S38",
+      "url": null
+    },
+    "2026Q3:S39": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Nigel Coe",
+      "location": "Q&A · S39",
+      "url": null
+    },
+    "2026Q3:S40": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Giordano Albertazzi",
+      "location": "Q&A · S40",
+      "url": null
+    },
+    "2026Q3:S41": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Operator",
+      "location": "Q&A · S41",
+      "url": null
+    },
+    "2026Q3:S42": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Nicole DeBlase",
+      "location": "Q&A · S42",
+      "url": null
+    },
+    "2026Q3:S43": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Giordano Albertazzi",
+      "location": "Q&A · S43",
+      "url": null
+    },
+    "2026Q3:S44": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Operator",
+      "location": "Q&A · S44",
+      "url": null
+    },
+    "2026Q3:S45": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Luke Junk",
+      "location": "Q&A · S45",
+      "url": null
+    },
+    "2026Q3:S46": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Giordano Albertazzi",
+      "location": "Q&A · S46",
+      "url": null
+    },
+    "2026Q3:S47": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Luke Junk",
+      "location": "Q&A · S47",
+      "url": null
+    },
+    "2026Q3:S48": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Operator",
+      "location": "Q&A · S48",
+      "url": null
+    },
+    "2026Q3:S49": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Ananda Baruah",
+      "location": "Q&A · S49",
+      "url": null
+    },
+    "2026Q3:S50": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Giordano Albertazzi",
+      "location": "Q&A · S50",
+      "url": null
+    },
+    "2026Q3:S51": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Ananda Baruah",
+      "location": "Q&A · S51",
+      "url": null
+    },
+    "2026Q3:S52": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Operator",
+      "location": "Q&A · S52",
+      "url": null
+    },
+    "2026Q3:S53": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Varun Govindaraj",
+      "location": "Q&A · S53",
+      "url": null
+    },
+    "2026Q3:S54": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Giordano Albertazzi",
+      "location": "Q&A · S54",
+      "url": null
+    },
+    "2026Q3:S55": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Varun Govindaraj",
+      "location": "Q&A · S55",
+      "url": null
+    },
+    "2026Q3:S56": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Giordano Albertazzi",
+      "location": "Q&A · S56",
+      "url": null
+    },
+    "2026Q3:S57": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Operator",
+      "location": "Q&A · S57",
+      "url": null
+    },
+    "2026Q3:S58": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Andrew Buscaglia",
+      "location": "Q&A · S58",
+      "url": null
+    },
+    "2026Q3:S59": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Craig Chamberlin",
+      "location": "Q&A · S59",
+      "url": null
+    },
+    "2026Q3:S60": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Andrew Buscaglia",
+      "location": "Q&A · S60",
+      "url": null
+    },
+    "2026Q3:S61": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Operator",
+      "location": "Q&A · S61",
+      "url": null
+    },
+    "2026Q3:S62": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Noah Kaye",
+      "location": "Q&A · S62",
+      "url": null
+    },
+    "2026Q3:S63": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Craig Chamberlin",
+      "location": "Q&A · S63",
+      "url": null
+    },
+    "2026Q3:S64": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Operator",
+      "location": "Q&A · S64",
+      "url": null
+    },
+    "2026Q3:S65": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — David Tarantino",
+      "location": "Q&A · S65",
+      "url": null
+    },
+    "2026Q3:S66": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Craig Chamberlin",
+      "location": "Q&A · S66",
+      "url": null
+    },
+    "2026Q3:S67": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Giordano Albertazzi",
+      "location": "Q&A · S67",
+      "url": null
+    },
+    "2026Q3:S68": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — David Tarantino",
+      "location": "Q&A · S68",
+      "url": null
+    },
+    "2026Q3:S69": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Operator",
+      "location": "Q&A · S69",
+      "url": null
+    },
+    "2026Q3:S70": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Giordano Albertazzi",
+      "location": "Q&A · S70",
+      "url": null
+    },
+    "2026Q3:S71": {
+      "kind": "transcript",
+      "source_id": "VRT-2026Q3",
+      "title": "VRT 2026Q3 call — Operator",
+      "location": "Q&A · S71",
+      "url": null
+    }
+  },
+  "warnings": [
+    "2026Q1: KPI 'EMEA organic growth': value -29 is not in its quote.",
+    "2026Q2: metric 'Net leverage': value -0.1 is not in its quote.",
+    "2026Q2: KPI 'EMEA organic growth': value -2 is not in its quote.",
+    "2026Q3: metric 'Net leverage': value -0.2 is not in its quote."
+  ]
+}

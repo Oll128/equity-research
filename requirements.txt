@@ -1,0 +1,9 @@
+# Core: earnings tracker, page generator, data fetchers, tests
+anthropic
+jsonschema
+python-dotenv
+requests
+yfinance
+curl_cffi
+beautifulsoup4
+pytest

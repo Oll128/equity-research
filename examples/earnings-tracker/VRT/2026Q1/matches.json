@@ -1,0 +1,21 @@
+{
+  "status": "no_candidates",
+  "error": null,
+  "model": null,
+  "built_at": "2026-10-29T12:18:54+00:00",
+  "ticker": "VRT",
+  "quarter": "2026Q1",
+  "fingerprint": "742b89a1b2366ce3",
+  "candidates": {
+    "C1": [],
+    "C2": [],
+    "C3": [],
+    "C4": [],
+    "C5": [],
+    "C6": [],
+    "C7": [],
+    "C8": []
+  },
+  "decisions": {},
+  "warnings": []
+}
