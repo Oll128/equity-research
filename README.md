@@ -1,26 +1,47 @@
 # Equity Research — AI Data-Centre Cooling
 
-Bottom-up equity research on the listed companies that move heat out of AI data centres, from the
-cold plate on the chip to the chillers on the roof.
+Bottom-up equity research on the listed thermal-management supply chain serving AI data centres:
+direct-to-chip cold plates, coolant distribution units (CDUs), facility-level heat rejection and
+immersion cooling.
 
-**[Read the research →](https://oll128.github.io/equity-research/)** (a single self-contained page,
-`docs/index.html`)
+**[Research report →](https://oll128.github.io/equity-research/)** (`docs/index.html`; prices
+refreshed daily, fundamentals weekly)
 
-The page covers:
+## Scope and coverage
 
-- **Industry structure**: the cooling chain mapped in four layers, in the order heat travels, and
-  how the listed names in each layer compete.
-- **Twelve stock pages**, including Vertiv, AAON, Trane, Carrier, Johnson Controls, Eaton, nVent,
-  Schneider, Daikin and three Taiwanese suppliers. Each is scored on six pillars (returns on
-  capital, free-cash-flow conversion, growth and how it's funded, balance sheet, valuation against
-  expectations including a reverse DCF, and estimate revisions), with rivals, margins and, for US filers,
-  a debt-maturity ladder from SEC filings.
-- **Earnings call trackers**: what management said, quarter by quarter, and whether they did it
-  (see below).
-- **Cooling outlook**: a cited synthesis of industry research covering market size, growth, and
-  where sources agree and disagree, checked against the news.
+- **Industry structure.** The value chain is segmented into four layers along the heat path:
+  1. chip-level cold plates and manifolds;
+  2. rack- and row-level CDUs;
+  3. facility heat rejection;
+  4. immersion.
 
-Every figure links back to its source with a reference chip.
+  Competitive positioning is assessed for the listed participants in each layer.
+- **Coverage universe.** Twelve companies:
+  - **US:** Vertiv (VRT), AAON (AAON), Trane Technologies (TT), Carrier Global (CARR), Johnson
+    Controls (JCI), Eaton (ETN), nVent Electric (NVT).
+  - **Europe:** Schneider Electric (SU.PA).
+  - **Japan:** Daikin Industries (6367.T).
+  - **Taiwan:** Delta Electronics (2308.TW), Asia Vital Components (3017.TW), Auras Technology
+    (3324.TWO).
+- **Analytical framework.** Each company is assessed on six pillars, in order of weight:
+  1. return on invested capital and its durability;
+  2. free-cash-flow conversion;
+  3. revenue growth and how it is funded;
+  4. balance-sheet strength and refinancing risk;
+  5. valuation relative to market-implied expectations (reverse DCF);
+  6. earnings-estimate revisions.
+
+  Each company page also includes:
+  - margin analysis;
+  - benchmarking against named listed competitors;
+  - for SEC registrants, the debt-maturity profile from 10-K XBRL data.
+- **Earnings call monitoring.** Reported results, guidance revisions and management commitments,
+  tracked quarter on quarter. Delivery is assessed against prior statements (see below).
+- **Sector outlook.** A sourced synthesis of third-party industry research: market size, growth
+  forecasts, and where the research agrees and disagrees. Findings are cross-checked against current
+  news flow.
+
+All figures are referenced to their primary source.
 
 ---
 
