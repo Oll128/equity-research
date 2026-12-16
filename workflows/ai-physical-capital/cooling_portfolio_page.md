@@ -149,6 +149,14 @@ previous quarter.
   the code, this SOP, the earnings tracker SOP and extraction prompt, and a worked VRT example.
   Licensed data (transcripts, research papers) and `.env` are never published.
 - **Do not push to the repo without the user's go-ahead.**
+- **Daily publish (approved 2026-12-16):** after the 09:00 price refresh, `refresh_cooling_prices.py` copies
+  the page to `~/equity-research/docs/index.html`, commits "Daily price refresh <DATE>" and pushes
+  (`publish()`; repo path overridable with env `COOLING_PUBLISH_REPO`; `--no-publish` to skip). Unchanged
+  page → no commit. A failed push is logged in the job's log and retried by the next run; it never stops
+  the local refresh. Commits use the GitHub noreply address set in that repo's local git config.
+- **Live link:** GitHub Pages needs the repo public (free plan):
+  `gh repo edit Oll128/equity-research --visibility public --accept-visibility-change-consequences`, then
+  enable Pages from `main` / `docs`. The page is then at https://oll128.github.io/equity-research/.
 
 ## Edge cases
 - No successful outlook build → no Outlook tab (expected; not an error).
