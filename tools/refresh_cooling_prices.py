@@ -27,6 +27,7 @@ import os
 import shutil
 import subprocess
 import sys
+import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -109,23 +110,31 @@ def publish(page, repo, run_date, git=None):
     repo = Path(repo)
     if not (repo / ".git").exists():
         return f"publish skipped: no git repo at {repo}"
-    git = git or (lambda *a: subprocess.run(["git", "-C", str(repo), *a], capture_output=True, text=True, timeout=120))
+    # .env's GH_TOKEN (loaded by other tools into this process) is stale; drop it so git's gh credential helper
+    # falls back to the keyring login.
+    env = {k: v for k, v in os.environ.items() if k not in ("GH_TOKEN", "GITHUB_TOKEN")}
+    git = git or (lambda *a: subprocess.run(["git", "-C", str(repo), *a], capture_output=True, text=True,
+                                            timeout=120, env=env))
     target = repo / "docs" / "index.html"
     target.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(page, target)
     git("add", "docs/index.html")
     if git("diff", "--cached", "--quiet").returncode == 0:
-        return "publish: page unchanged, nothing to push"
-    done = git("commit", "-m", f"Daily price refresh {run_date.isoformat()}")
-    if done.returncode != 0:
-        return f"publish failed at commit: {(done.stderr or done.stdout).strip()[:200]}"
+        ahead = git("rev-list", "--count", "@{u}..HEAD")
+        if ahead.returncode != 0 or ahead.stdout.strip() in ("", "0"):
+            return "publish: page unchanged, nothing to push"
+        # an earlier run committed but failed to push: retry it now
+    else:
+        done = git("commit", "-m", f"Daily price refresh {run_date.isoformat()}")
+        if done.returncode != 0:
+            return f"publish failed at commit: {(done.stderr or done.stdout).strip()[:200]}"
     pushed = git("push", "--quiet")
     if pushed.returncode != 0:
         return f"publish committed but push failed (retried next run): {pushed.stderr.strip()[:200]}"
     return "publish: pushed docs/index.html"
 
 
-def main(argv=None, fetch=None, tmp_dir=TMP, render=None, publish_repo=None):
+def main(argv=None, fetch=None, tmp_dir=TMP, render=None, publish_repo=None, retry_wait=180):
     ap = argparse.ArgumentParser(description="Daily price refresh of the cooling dashboard.")
     ap.add_argument("--date", help="Run date YYYY-MM-DD (default: today)")
     ap.add_argument("--no-render", action="store_true", help="Write the stock file only")
@@ -147,6 +156,11 @@ def main(argv=None, fetch=None, tmp_dir=TMP, render=None, publish_repo=None):
         fetch = lambda s: fetch_stock_data.fetch_ticker_data(s, news_tier="tier1", period="1y")  # noqa: E731
 
     new, ok, failed = refresh(base_file, tickers, fetch, run_date)
+    if not ok and retry_wait:
+        # launchd fires on wake, often before the network is up (DNS errors): wait once and retry
+        print(f"  Every price fetch failed; retrying in {retry_wait}s")
+        time.sleep(retry_wait)
+        new, ok, failed = refresh(base_file, tickers, fetch, run_date)
     print(f"  Base: {base_path.name} · refreshed {len(ok)}/{len(tickers)}"
           + (f" · kept old prices for {', '.join(failed)}" if failed else ""))
     if not ok:

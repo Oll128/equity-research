@@ -61,7 +61,7 @@ def test_main_builds_on_latest_file_renders_and_copies(tmp_path):
 
 def test_main_writes_nothing_when_every_fetch_fails(tmp_path):
     _write(tmp_path, "2026-12-14", BASE)
-    rc = rcp.main(["--date", "2026-12-16", "--no-render"], fetch=lambda s: {"fetch_success": False},
+    rc = rcp.main(["--date", "2026-12-16", "--no-render"], fetch=lambda s: {"fetch_success": False}, retry_wait=0,
                   tmp_dir=tmp_path)
     assert rc == 1 and not (tmp_path / "ai_capital_stock_data_2026-12-16.json").exists()
 
@@ -106,6 +106,13 @@ def test_publish_copies_commits_and_pushes(tmp_path):
     assert rcp.publish(page, repo, date(2026, 12, 16)) == "publish: pushed docs/index.html"
     assert (repo / "docs" / "index.html").read_text() == "<html>v1</html>"
     assert "unchanged" in rcp.publish(page, repo, date(2026, 12, 16))
+    # a commit left unpushed by an earlier failed run is pushed on the next run
+    (repo / "extra.txt").write_text("y")
+    _git("add", ".", cwd=repo); _git("commit", "-qm", "local only", cwd=repo)
+    assert rcp.publish(page, repo, date(2026, 12, 17)) == "publish: pushed docs/index.html"
+    import subprocess
+    assert subprocess.run(["git", "rev-list", "--count", "@{u}..HEAD"], cwd=repo, capture_output=True,
+                          text=True).stdout.strip() == "0"
 
 
 def test_publish_skips_without_repo_and_reports_push_failure(tmp_path):
@@ -117,3 +124,20 @@ def test_publish_skips_without_repo_and_reports_push_failure(tmp_path):
     page = tmp_path / "p.html"
     page.write_text("x")
     assert "push failed" in rcp.publish(page, repo, date(2026, 12, 16))  # no remote configured
+
+
+def test_main_retries_once_when_every_fetch_fails(tmp_path, monkeypatch):
+    _write(tmp_path, "2026-12-14", BASE)
+    state = {"network_up": False, "waits": []}
+
+    def wait(s):  # the network comes up while we wait
+        state["waits"].append(s)
+        state["network_up"] = True
+
+    def fetch(sym):
+        return fake_fetch("VRT") if state["network_up"] else {"fetch_success": False}
+
+    monkeypatch.setattr(rcp.time, "sleep", wait)
+    rc = rcp.main(["--date", "2026-12-16", "--no-render"], fetch=fetch, tmp_dir=tmp_path, retry_wait=5)
+    assert rc == 0 and state["waits"] == [5]
+    assert (tmp_path / "ai_capital_stock_data_2026-12-16.json").exists()
